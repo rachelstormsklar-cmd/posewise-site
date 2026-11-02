@@ -381,7 +381,8 @@ nav .navcta{padding:10px 16px;font-size:14px}
       <input type="text" name="name" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name">
       <input type="email" name="email" placeholder="Email address" autocomplete="email" required aria-label="Email address">
       <input type="tel" name="phone" placeholder="Phone number (optional)" autocomplete="tel" aria-label="Phone number">
-      <input type="hidden" name="_subject" value="New Posewise beta signup">
+      <input type="hidden" name="source" id="source" value="direct">
+      <input type="hidden" name="_subject" id="subject" value="New Posewise beta signup">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="https://posewise.app/thanks">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -401,7 +402,26 @@ nav .navcta{padding:10px 16px;font-size:14px}
   </div>
 </footer>
 
-
+<script>
+// Tags each beta signup with the ad or link that brought the visitor in, e.g. "meta / beta_pmf / live-cue".
+// First touch wins and is kept 30 days, so someone who lands from an ad, reads a pose guide and comes back
+// via /#join still counts for that ad. Values are reduced to [a-z0-9_-] so the field can't carry anything else.
+(function () {
+  var KEY = 'pw_source', TTL = 30 * 864e5;
+  var clean = function (v) { return (v || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40); };
+  var q = new URLSearchParams(location.search);
+  var parts = ['utm_source', 'utm_campaign', 'utm_content'].map(function (k) { return clean(q.get(k)); }).filter(Boolean);
+  var source = parts.join(' / ');
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (saved && Date.now() - saved.t < TTL) source = saved.s;
+    else if (source) localStorage.setItem(KEY, JSON.stringify({ s: source, t: Date.now() }));
+  } catch (e) {}
+  if (!source) return;
+  document.getElementById('source').value = source;
+  document.getElementById('subject').value = 'New Posewise beta signup (' + source + ')';
+})();
+</script>
 
 </body>
 </html>
