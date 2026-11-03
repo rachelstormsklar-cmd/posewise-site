@@ -24,7 +24,7 @@
    "description": "Four things usually hold back Upward Dog, and a daily exercise that fixes each one.",
    "image": "https://posewise.app/assets/art_up_dog.webp",
    "datePublished": "2026-10-06",
-   "dateModified": "2026-10-06",
+   "dateModified": "2026-11-03",
    "author": {
     "@type": "Organization",
     "name": "Posewise",
@@ -186,6 +186,38 @@ h2{margin:36px 0 14px;font-size:22px;font-weight:800;letter-spacing:-.025em;line
 .fix .cue::after{content:"”"}
 .cueonly{font-size:14px;color:var(--accent-deep);margin:4px 0 0}
 
+.kicker a{color:inherit;text-decoration:none}
+.fix .try li a{display:block;color:inherit;text-decoration:none}
+.fix .check{margin:0 0 12px;font-size:14.5px;background:var(--bg);border-radius:12px;padding:10px 12px}
+.fix .check b{color:var(--accent-deep)}
+
+.exhero{margin:22px 0 0;border-radius:22px;background:var(--art);display:flex;justify-content:center;padding:12px}
+.exhero img{display:block;width:100%;max-width:280px;height:auto;aspect-ratio:1}
+.dose{margin:12px 0 0;font-size:15px;color:var(--ink-soft)}
+.dose b{color:var(--accent-deep)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 12px 40px;font-size:16.5px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;background:var(--surface);color:var(--accent-deep);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.feel{margin:4px 0 0;background:var(--surface);border-radius:16px;padding:14px 16px;font-size:15.5px;color:var(--ink-soft)}
+.feel b{color:var(--ink)}
+
+.helps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.helps a{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.helps img{flex:none;width:56px;height:56px;border-radius:14px;background:var(--art);object-fit:contain}
+.helps span{font-size:14.5px;color:var(--ink-soft)}
+.helps b{display:block;font-size:16px;color:var(--ink)}
+.meanwhile{margin:0;padding:0 0 0 20px;color:var(--ink-soft);font-size:16px}
+.meanwhile li{margin:0 0 6px}
+.qlinks{list-style:none;margin:0;padding:0}
+.qlinks li{border-bottom:1px solid var(--line)}
+.qlinks li:first-child{border-top:1px solid var(--line)}
+.qlinks a{display:block;padding:12px 0;font-weight:700;text-decoration:none}
+.qlinks.big a{font-size:17px;padding:16px 0}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.grid a{display:block;background:var(--surface);border-radius:16px;overflow:hidden;color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;line-height:1.3}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.grid span{display:block;padding:8px 10px 10px}
+
 .app{border:1.5px solid var(--accent);border-radius:22px;padding:20px;margin:32px 0 0}
 .app h2{margin:0 0 8px}
 .app p{margin:0 0 16px;color:var(--ink-soft);font-size:16px}
@@ -243,28 +275,28 @@ footer a{text-decoration:none;color:inherit}
   <section class="fix" id="pressing">
     <p class="say"><b>Build pressing strength</b>, and your arms will straighten and hold your chest up.</p>
     <p class="why">When the arms can’t yet carry you, the elbows bend and the chest sinks back toward Cobra.</p>
-    <ul class="try"><li><img src="/assets/ex/pushup_hold.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Push-up hold<span>30s</span></div></li><li><img src="/assets/ex/cobra_prone_lift.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Prone chest lifts<span>10 reps</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/push-up-hold"><img src="/assets/ex/pushup_hold.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Push-up hold<span>30s</span></div></a></li><li><a href="/exercises/prone-chest-lifts"><img src="/assets/ex/cobra_prone_lift.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Prone chest lifts<span>10 reps</span></div></a></li></ul>
     <p class="cue">Press the floor away to straighten your arms.</p>
   </section>
 
   <section class="fix" id="upper-back">
     <p class="say"><b>Open your upper back</b>, and the bend will spread up your spine instead of pinching your low back.</p>
     <p class="why">A stiff upper back, often with tight hip flexors, lets the hips sink and the bend collect in the low back.</p>
-    <ul class="try"><li><img src="/assets/ex/thoracic_extension_mobility.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Upper-back extensions<span>8–10 reps</span></div></li><li><img src="/assets/ex/hip_flexor_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Low lunge stretch<span>30s a side</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/upper-back-extensions"><img src="/assets/ex/thoracic_extension_mobility.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Upper-back extensions<span>8–10 reps</span></div></a></li><li><a href="/exercises/low-lunge-stretch"><img src="/assets/ex/hip_flexor_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Low lunge stretch<span>30s a side</span></div></a></li></ul>
     <p class="cue">Lift through your chest, not your low back.</p>
   </section>
 
   <section class="fix" id="legs">
     <p class="say"><b>Build glute and leg strength</b>, and your thighs will lift off the mat.</p>
     <p class="why">When the legs go slack, the thighs drop and the low back takes the load.</p>
-    <ul class="try"><li><img src="/assets/ex/prone_leg_lift.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Prone leg lifts<span>12 a side</span></div></li><li><img src="/assets/ex/quad_sets.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Quad sets<span>12 a side</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/prone-leg-lifts"><img src="/assets/ex/prone_leg_lift.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Prone leg lifts<span>12 a side</span></div></a></li><li><a href="/exercises/quad-sets"><img src="/assets/ex/quad_sets.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Quad sets<span>12 a side</span></div></a></li></ul>
     <p class="cue">Press the tops of your feet down and lift your thighs.</p>
   </section>
 
   <section class="fix" id="shoulders">
     <p class="say"><b>Free up your shoulders</b>, and your shoulders will stack over your wrists.</p>
     <p class="why">Tight lats or a tired core let the shoulders drift forward of the hands and hunch toward the ears.</p>
-    <ul class="try"><li><img src="/assets/ex/lat_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Lat stretch<span>20s a side</span></div></li><li><img src="/assets/ex/core_control_transition.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Plank to up dog<span>8 slow reps</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/lat-stretch"><img src="/assets/ex/lat_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Lat stretch<span>20s a side</span></div></a></li><li><a href="/exercises/plank-to-up-dog"><img src="/assets/ex/core_control_transition.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Plank to up dog<span>8 slow reps</span></div></a></li></ul>
     <p class="cue">Shift your shoulders back over your wrists.</p>
   </section>
 
@@ -299,15 +331,18 @@ footer a{text-decoration:none;color:inherit}
     <p>Film yourself from the side. Or use Posewise, an iPhone app that measures your Upward Dog with the camera, speaks corrections as you hold it, and builds a six-minute daily plan for what it finds.</p>
   </details>
 
-  <p class="meta">Updated October 6, 2026 · General information, not medical advice.<br>More pose guides: <a href="/poses/downward-dog">Downward Dog</a> · <a href="/poses/warrior-2">Warrior II</a> · <a href="/poses/warrior-1">Warrior I</a> · <a href="/poses/chair">Chair Pose</a> · <a href="/poses/crescent-lunge">Crescent Lunge</a> · <a href="/poses/extended-side-angle">Extended Side Angle</a> · <a href="/poses/goddess">Goddess Pose</a> · <a href="/poses/triangle">Triangle Pose</a> · <a href="/poses/tree">Tree Pose</a> · <a href="/poses/cobra">Cobra Pose</a> · <a href="/poses/bridge">Bridge Pose</a> · <a href="/poses/mountain">Mountain Pose</a> · <a href="/poses/childs-pose">Child’s Pose</a></p>
+  <p class="meta">Updated November 3, 2026 · General information, not medical advice.<br>More pose guides: <a href="/poses/downward-dog">Downward Dog</a> · <a href="/poses/warrior-2">Warrior II</a> · <a href="/poses/warrior-1">Warrior I</a> · <a href="/poses/chair">Chair Pose</a> · <a href="/poses/crescent-lunge">Crescent Lunge</a> · <a href="/poses/extended-side-angle">Extended Side Angle</a> · <a href="/poses/goddess">Goddess Pose</a> · <a href="/poses/triangle">Triangle Pose</a> · <a href="/poses/tree">Tree Pose</a> · <a href="/poses/cobra">Cobra Pose</a> · <a href="/poses/bridge">Bridge Pose</a> · <a href="/poses/mountain">Mountain Pose</a> · <a href="/poses/childs-pose">Child’s Pose</a></p>
 </main>
 
 <footer>
   <div class="fg">
     <span>© 2026 Posewise.</span>
-    <div class="links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:hello@posewise.app">Support</a></div>
+    <div class="links"><a href="/#poses">Poses</a><a href="/exercises/">Exercises</a><a href="/fixes/">Fixes</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:hello@posewise.app">Support</a></div>
   </div>
 </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@amplitude/analytics-browser@2.48.0/lib/scripts/amplitude-min.js"></script>
+<script src="/assets/analytics.js"></script>
 
 </body>
 </html>

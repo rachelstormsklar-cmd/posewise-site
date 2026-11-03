@@ -1,0 +1,426 @@
+{
+  "doorway_lat_stretch": {
+    "slug": "doorway-lat-stretch", "name": "Doorway lat stretch", "kind": "Flexibility", "dose": "20s a side",
+    "lede": "A hanging side-body stretch for the lats, the muscles that hold your arms down when a pose asks them to go overhead.",
+    "steps": [
+      "Stand beside a doorway and reach the near arm overhead to grip the top inside edge of the frame.",
+      "Cross your far leg behind your near leg.",
+      "Let your hips sink away and back from the doorway, so your body hangs in one long curve from your hand, down through your ribs, to the opposite hip.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Along the side of your back, from your armpit down toward your waist."
+  },
+  "wall_slides": {
+    "slug": "wall-slides", "name": "Wall slides", "kind": "Mobility", "dose": "10 reps",
+    "lede": "A shoulder drill that buys the overhead range most standing poses ask for, without letting your low back cheat.",
+    "steps": [
+      "Stand with your back against a wall, arms bent to 90° and pressed against it like a goalpost.",
+      "Keeping your arms and low back in contact with the wall, slide your arms up overhead.",
+      "Slide them back down to the goalpost.",
+      "Stop the reach where your low back starts to arch off the wall."
+    ],
+    "feel": "Across the front of your shoulders and between your shoulder blades."
+  },
+  "pelvic_tilt_drill": {
+    "slug": "pelvic-tilts", "name": "Pelvic tilts", "kind": "Mobility", "dose": "10 slow reps",
+    "lede": "A small, slow drill that teaches you to control your pelvis, so your low back stops doing work your core should be doing.",
+    "steps": [
+      "Lie on your back with your knees bent and feet flat.",
+      "Gently tilt your pelvis by tightening your lower belly, flattening your low back into the floor.",
+      "Hold for a second, then release back to a natural arch.",
+      "Keep it slow and controlled."
+    ],
+    "feel": "Low in your belly, with your low back moving gently."
+  },
+  "split_squat": {
+    "slug": "split-squats", "name": "Split squats", "kind": "Strength", "dose": "8 a side",
+    "lede": "The most direct way to build the front-leg strength that lunges and Warrior poses need to hold a 90° knee.",
+    "steps": [
+      "Step one foot forward into a staggered stance.",
+      "Bend both knees and lower straight down until your back knee nearly touches the floor.",
+      "Push through your front foot to stand back up.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "In the front of the thigh and the glute of your front leg."
+  },
+  "core_bracing_drill": {
+    "slug": "core-bracing", "name": "Core bracing", "kind": "Strength", "dose": "10 reps",
+    "lede": "A floor drill for holding your low back still while your legs move, the same job your core does in standing and backbending poses.",
+    "steps": [
+      "Lie on your back with your knees bent.",
+      "Brace your core as if someone were about to tap your stomach.",
+      "Slowly slide one leg out flat along the floor without letting your low back arch, then bring it back.",
+      "Alternate sides."
+    ],
+    "feel": "Deep in your belly. If you feel your low back lift, you’ve gone too far."
+  },
+  "goblet_squat": {
+    "slug": "goblet-squats", "name": "Goblet squats", "kind": "Strength", "dose": "12 reps",
+    "lede": "A squat with the weight held at your chest, which keeps you upright and builds the quad and glute strength to sit low.",
+    "steps": [
+      "Hold a weight at chest height, or just clasp your hands there.",
+      "Squat by sending your hips back and bending your knees, chest up, heels planted.",
+      "Drive back up to standing."
+    ],
+    "feel": "In your thighs and glutes."
+  },
+  "ankle_dorsiflexion_drill": {
+    "slug": "ankle-mobility-drill", "name": "Ankle mobility drill", "kind": "Mobility", "dose": "10 a side",
+    "lede": "A knee-to-wall drill that frees up how far your ankle bends, which decides whether your heels stay down in Down Dog, lunges and Chair.",
+    "steps": [
+      "Face a wall in a half-kneeling or staggered stance.",
+      "Keeping your front heel on the floor, drive your front knee forward over your toes and a little past them.",
+      "Come back, and repeat.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "At the front of the ankle and low in the calf."
+  },
+  "calf_stretch": {
+    "slug": "wall-calf-stretch", "name": "Wall calf stretch", "kind": "Flexibility", "dose": "20s a side",
+    "lede": "The classic straight-leg calf stretch, for heels that won’t come down in Downward Dog or Warrior I.",
+    "steps": [
+      "Stand facing a wall with both hands on it at chest height.",
+      "Step one foot well back, heel flat on the floor and that leg straight.",
+      "Lean your hips toward the wall until you feel the stretch in the back calf.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Through the calf of your back leg."
+  },
+  "clamshells": {
+    "slug": "clamshells", "name": "Clamshells", "kind": "Strength", "dose": "12 a side",
+    "lede": "Targets the outer glutes, the muscles that keep your knees from caving in and your hips level on one leg.",
+    "steps": [
+      "Lie on your side with your knees bent and your hips stacked straight on top of each other.",
+      "Keeping your feet together, open your top knee upward like a clamshell.",
+      "Lower it with control.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "On the outside of your top hip, not in your low back."
+  },
+  "lateral_step_out": {
+    "slug": "lateral-step-outs", "name": "Lateral step-outs", "kind": "Strength", "dose": "10 a side",
+    "lede": "A standing outer-hip exercise that trains your knee to track out over your toes while you’re bent and loaded.",
+    "steps": [
+      "Stand in a quarter squat with your toes pointing forward.",
+      "Step one foot wide out to the side and sink into that hip, chest up.",
+      "Push off that foot to come back to the start.",
+      "Keep your knees pressing out, never caving in. Do all your reps on one side, then switch."
+    ],
+    "feel": "On the outside of the hip you step toward."
+  },
+  "chin_tuck": {
+    "slug": "chin-tucks", "name": "Chin tucks", "kind": "Mobility", "dose": "10 slow reps",
+    "lede": "A tiny movement that brings a forward-drifting head back over your shoulders and keeps your neck long in backbends.",
+    "steps": [
+      "Sit or stand tall, looking straight ahead.",
+      "Without tipping your head down, draw your chin straight back, as if making a double chin.",
+      "Hold for a second, then release.",
+      "Keep it small: a couple of centimetres is plenty."
+    ],
+    "feel": "A gentle lengthening at the back of your neck."
+  },
+  "thoracic_extension_mobility": {
+    "slug": "upper-back-extensions", "name": "Upper-back extensions", "kind": "Mobility", "dose": "8 reps",
+    "lede": "Teaches your upper back to arch, so backbends stop collecting in your low back and your head can stack over your shoulders.",
+    "steps": [
+      "Sit or kneel with your hands clasped behind your head, elbows wide.",
+      "Gently arch your upper back, over a foam roller if you have one, keeping your low back neutral.",
+      "Return to upright."
+    ],
+    "feel": "Between your shoulder blades, not in your low back."
+  },
+  "hip_flexor_stretch": {
+    "slug": "low-lunge-stretch", "name": "Low lunge stretch", "kind": "Flexibility", "dose": "30s a side",
+    "lede": "A kneeling hip flexor stretch for the tightness that tips your pelvis forward, bends your back leg and leans your chest in lunges.",
+    "steps": [
+      "Step into a low lunge with your back knee on the floor.",
+      "Shift your hips forward and tuck your pelvis slightly.",
+      "Keep your torso upright and hold where you feel the stretch.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Along the front of your back hip and thigh."
+  },
+  "standing_quad_stretch": {
+    "slug": "standing-quad-stretch", "name": "Standing quad stretch", "kind": "Flexibility", "dose": "20s a side",
+    "lede": "A simple quad stretch for a back knee that won’t straighten in Warrior II, Crescent Lunge or Side Angle.",
+    "steps": [
+      "Stand tall, holding something for balance if you need to.",
+      "Bend one knee, take hold of that foot behind you, and gently draw your heel toward your glute.",
+      "Keep your knees close together and your low back from arching.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Down the front of the thigh of the bent leg."
+  },
+  "adductor_stretch": {
+    "slug": "side-lunge-groin-stretch", "name": "Side-lunge groin stretch", "kind": "Flexibility", "dose": "20s a side",
+    "lede": "Opens the inner thighs, which pull the back knee into a bend in wide-legged poses and cap how deep you sink in Goddess.",
+    "steps": [
+      "Step into a wide side lunge, bending one knee and keeping the other leg straight with that foot flat.",
+      "Sink toward the bent knee until you feel a stretch along the inner thigh of the straight leg.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Along the inner thigh of the straight leg."
+  },
+  "glute_bridge": {
+    "slug": "glute-bridges", "name": "Glute bridges", "kind": "Strength", "dose": "12 reps",
+    "lede": "Builds the glute and hamstring strength that lifts your hips in Bridge and steadies your trunk in standing poses.",
+    "steps": [
+      "Lie on your back with your knees bent and feet flat on the floor.",
+      "Squeeze your glutes and lift your hips until your body makes a straight line from shoulders to knees.",
+      "Lower with control."
+    ],
+    "feel": "In your glutes and the backs of your thighs, not your low back."
+  },
+  "prone_leg_lift": {
+    "slug": "prone-leg-lifts", "name": "Prone leg lifts", "kind": "Strength", "dose": "12 a side",
+    "lede": "A face-down glute exercise that teaches your legs to lift and work in backbends, so your low back isn’t carrying them.",
+    "steps": [
+      "Lie face down with your legs straight.",
+      "Keeping that leg straight and your pelvis pressed into the floor, lift one leg a few inches.",
+      "Pause, then lower with control.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "In the glute of the lifting leg."
+  },
+  "neck_release": {
+    "slug": "seated-neck-release", "name": "Seated neck release", "kind": "Flexibility", "dose": "20s a side",
+    "lede": "A gentle side-neck stretch for a neck that won’t let go in resting poses or under load in Bridge.",
+    "steps": [
+      "Sit or stand tall with your shoulders relaxed down.",
+      "Let your right ear drift toward your right shoulder.",
+      "Rest your right hand lightly on your head for a little weight. Don’t pull.",
+      "Keep your left shoulder heavy, and switch sides halfway through."
+    ],
+    "feel": "Along the side of your neck, away from the tilt."
+  },
+  "core_stability_work": {
+    "slug": "dead-bugs", "name": "Dead bugs", "kind": "Strength", "dose": "8 a side",
+    "lede": "A slow core exercise that trains your trunk to stay still while your arms and legs move, which is what keeps you upright in standing poses.",
+    "steps": [
+      "Lie on your back with your knees bent to 90° over your hips, in tabletop.",
+      "Slowly reach one arm and the opposite leg away from you, low back pressed flat, hips still.",
+      "Bring them back, then switch sides.",
+      "Go slowly, and don’t let your back arch."
+    ],
+    "feel": "Deep in your belly."
+  },
+  "wall_lunge_hold": {
+    "slug": "wall-lunge-hold", "name": "Wall lunge hold", "kind": "Strength", "dose": "20s a side",
+    "lede": "A held lunge at the depth Warrior II and Crescent Lunge ask for, so your legs learn to stay there.",
+    "steps": [
+      "Step into a lunge with your front shin vertical. Use a wall nearby for balance if you need it.",
+      "Hold the depth, with your front knee stacked over your ankle rather than drifting past your toes.",
+      "Switch sides halfway through."
+    ],
+    "feel": "In the front thigh and glute of your front leg."
+  },
+  "reclined_hamstring_stretch": {
+    "slug": "reclined-hamstring-stretch", "name": "Reclined hamstring stretch", "kind": "Flexibility", "dose": "45s a side",
+    "lede": "A lying-down hamstring stretch that keeps your back supported, for legs that won’t straighten in Downward Dog or Triangle.",
+    "steps": [
+      "Lie on your back.",
+      "Draw one knee toward your chest, then clasp both hands behind that thigh or calf.",
+      "Gently straighten the leg toward the ceiling as far as is comfortable, low back flat on the floor.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Along the back of the raised thigh."
+  },
+  "forward_fold_hamstring_release": {
+    "slug": "bent-knee-forward-fold", "name": "Bent-knee forward fold", "kind": "Flexibility", "dose": "Hold 45s",
+    "lede": "A relaxed, knees-soft forward fold that eases tight hamstrings without forcing a straight-leg reach.",
+    "steps": [
+      "Stand with your feet hip-width apart.",
+      "Hinge at the hips and fold forward, letting your head and arms hang heavy.",
+      "Keep a soft bend in your knees. The goal is a relaxed stretch, not touching the floor."
+    ],
+    "feel": "Through the backs of your legs and along your back."
+  },
+  "quad_sets": {
+    "slug": "quad-sets", "name": "Quad sets", "kind": "Strength", "dose": "12 a side",
+    "lede": "A small squeeze that wakes up the muscle on top of your thigh, for a standing leg that softens in Tree or thighs that sag in Upward Dog.",
+    "steps": [
+      "Sit or lie with one leg straight.",
+      "Tighten the muscle on top of your thigh to press the back of your knee down toward the floor.",
+      "Hold briefly, then release.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "On the top of your thigh, just above the knee."
+  },
+  "full_body_reach": {
+    "slug": "full-body-reach", "name": "Full-body reach", "kind": "Flexibility", "dose": "Hold 30s",
+    "lede": "A lying-down lengthening stretch for the lats and shoulders, so a long forward reach feels restful instead of effortful.",
+    "steps": [
+      "Lie on your back with your legs straight and both arms reaching overhead along the floor.",
+      "Stretch your fingertips one way and your heels the other, into one long line.",
+      "Breathe, release, and repeat."
+    ],
+    "feel": "Along your sides, from your armpits to your hips."
+  },
+  "diaphragmatic_breathing": {
+    "slug": "belly-breathing", "name": "Belly breathing", "kind": "Mobility", "dose": "Breathe 60s",
+    "lede": "Slow breathing into your belly, the simplest way to help your neck and shoulders let go in resting poses.",
+    "steps": [
+      "Lie on your back with your knees bent, one hand on your chest and one on your belly.",
+      "Breathe in slowly through your nose so the belly hand rises and the chest hand stays still.",
+      "Breathe out slowly through your mouth.",
+      "Make each exhale a little longer than the inhale."
+    ],
+    "feel": "Your belly rising and falling, and your shoulders softening."
+  },
+  "plank_hold": {
+    "slug": "plank-hold", "name": "Plank hold", "kind": "Strength", "dose": "Hold 30s",
+    "lede": "Builds the shoulder and core strength that keeps your arms straight and your weight back in Downward Dog.",
+    "steps": [
+      "Hold a forearm or straight-arm plank with your body in a straight line from head to heels.",
+      "Brace your core and squeeze your glutes so your hips neither sag nor pike."
+    ],
+    "feel": "Through your belly, shoulders and glutes."
+  },
+  "plank_to_downdog": {
+    "slug": "plank-to-down-dog", "name": "Plank to down dog", "kind": "Strength", "dose": "8 slow reps",
+    "lede": "A slow transition that builds pressing strength through the exact range Downward Dog uses.",
+    "steps": [
+      "Start in plank.",
+      "Push your hips up and back into Downward Dog, pressing your heels toward the floor.",
+      "Shift forward into plank with control.",
+      "Move slowly. The strength is built in the transition."
+    ],
+    "feel": "In your shoulders, arms and core."
+  },
+  "wrist_mobility_prep": {
+    "slug": "wrist-mobility-prep", "name": "Wrist mobility prep", "kind": "Mobility", "dose": "8 circles, then 10 rocks",
+    "lede": "Circles and gentle rocks that get your wrists ready to take weight, for poses that put you on your hands.",
+    "steps": [
+      "Hold your arms out in front and draw slow circles with both fists, one direction, then the other.",
+      "Come to hands and knees with your palms flat.",
+      "Rock gently forward and back over your hands, loading and unloading your wrists a little at a time."
+    ],
+    "feel": "A gentle stretch through the wrists and forearms. Never sharp pain."
+  },
+  "scapular_pushups": {
+    "slug": "scapular-push-ups", "name": "Scapular push-ups", "kind": "Strength", "dose": "12 reps",
+    "lede": "A small push-up that trains your shoulder blades to push the floor away, which takes weight out of your wrists.",
+    "steps": [
+      "Start in plank with your arms straight.",
+      "Without bending your elbows, let your shoulder blades squeeze together so your chest dips slightly.",
+      "Push the floor away to spread them apart.",
+      "Keep the movement small and controlled."
+    ],
+    "feel": "Around your shoulder blades and the sides of your ribs."
+  },
+  "floor_angel": {
+    "slug": "floor-angels", "name": "Floor angels", "kind": "Mobility", "dose": "8 slow reps",
+    "lede": "A lying-down shoulder drill for even, relaxed arms in goalpost and overhead shapes.",
+    "steps": [
+      "Lie on your back with your knees bent and your arms out in a goalpost, backs of your hands toward the floor.",
+      "Slowly slide your arms overhead, keeping your hands and low back as close to the floor as you can.",
+      "Slide back down.",
+      "Go only as far as you can without your back lifting."
+    ],
+    "feel": "Across your chest and the fronts of your shoulders."
+  },
+  "step_down": {
+    "slug": "step-downs", "name": "Step-downs", "kind": "Strength", "dose": "8 a side",
+    "lede": "A single-leg exercise on a stair that builds the standing-leg strength and knee control balance poses depend on.",
+    "steps": [
+      "Stand on one leg on a bottom stair or low step, the other foot hanging free beside it.",
+      "Slowly bend the standing knee to lower the free heel toward the floor.",
+      "Keep that knee tracking over your second toe, not caving in, then press back up.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "In the thigh and outer hip of your standing leg."
+  },
+  "thread_the_needle": {
+    "slug": "thread-the-needle", "name": "Thread the needle", "kind": "Flexibility", "dose": "30s a side",
+    "lede": "A hands-and-knees twist that frees up upper-back rotation, so your chest can turn open in Triangle.",
+    "steps": [
+      "Start on hands and knees.",
+      "Slide your right arm under your body and across to the left, lowering your right shoulder and the side of your head toward the floor.",
+      "Keep your hips over your knees so the turn comes from your upper back.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Between your shoulder blades and across the back of the lowered shoulder."
+  },
+  "seated_twist_mobility": {
+    "slug": "seated-spinal-twist", "name": "Seated spinal twist", "kind": "Flexibility", "dose": "30s a side",
+    "lede": "A seated twist for a stiff upper back that keeps your chest facing the floor in side-bending and twisting poses.",
+    "steps": [
+      "Sit with both legs straight, then cross one foot over the opposite thigh so that knee points up.",
+      "Sit tall, place the opposite elbow outside the raised knee, and turn your chest toward it.",
+      "Lengthen up as you breathe in and turn a little more as you breathe out.",
+      "Switch sides halfway through."
+    ],
+    "feel": "Through your mid and upper back."
+  },
+  "pushup_hold": {
+    "slug": "push-up-hold", "name": "Push-up hold", "kind": "Strength", "dose": "Hold 30s",
+    "lede": "A hold at the bottom of a push-up that builds the arm strength to straighten your arms and carry your chest in Upward Dog.",
+    "steps": [
+      "Lower into the bottom of a push-up, chest a few inches off the floor and elbows bent.",
+      "Hold, with your body in a straight line and your core braced."
+    ],
+    "feel": "In your chest, triceps and shoulders."
+  },
+  "cobra_prone_lift": {
+    "slug": "prone-chest-lifts", "name": "Prone chest lifts", "kind": "Strength", "dose": "10 reps",
+    "lede": "Lifts your chest with your back muscles rather than your arms, the strength that makes a backbend feel light.",
+    "steps": [
+      "Lie face down with your hands resting lightly under your shoulders.",
+      "Press your hips into the floor and lift your chest using your back, not by pushing hard through your hands.",
+      "Pause at the top, then lower with control."
+    ],
+    "feel": "Along the muscles either side of your spine, mostly in the upper back."
+  },
+  "lat_stretch": {
+    "slug": "lat-stretch", "name": "Lat stretch", "kind": "Flexibility", "dose": "20s a side",
+    "lede": "A kneeling stretch for tight lats, which pull your shoulders forward of your wrists in Upward Dog.",
+    "steps": [
+      "Kneel in front of a chair or other low surface.",
+      "Reach both arms forward and rest your hands on it.",
+      "Sink your hips back and let your chest melt toward the floor."
+    ],
+    "feel": "Along the sides of your back and through your armpits."
+  },
+  "core_control_transition": {
+    "slug": "plank-to-up-dog", "name": "Plank to up dog", "kind": "Strength", "dose": "8 slow reps",
+    "lede": "A slow transition that trains your shoulders to stay stacked over your wrists as you move into Upward Dog.",
+    "steps": [
+      "From plank, move slowly into Upward Dog.",
+      "Keep your shoulders over your wrists and your core engaged so your low back doesn’t collapse.",
+      "Shift back to plank. That’s one rep."
+    ],
+    "feel": "In your shoulders, core and the fronts of your arms."
+  },
+  "figure_four_stretch": {
+    "slug": "figure-four-stretch", "name": "Figure-four stretch", "kind": "Flexibility", "dose": "30s a side",
+    "lede": "A lying-down hip stretch for deep tightness that pulls the back hip open in Warrior I.",
+    "steps": [
+      "Lie on your back with your knees bent.",
+      "Cross one ankle over the opposite thigh, just above the knee.",
+      "Reach through and clasp behind that thigh, drawing it gently toward you.",
+      "Keep your head and shoulders relaxed on the floor, and switch sides halfway through."
+    ],
+    "feel": "Deep in the glute of the crossed leg."
+  },
+  "isometric_raise_hold": {
+    "slug": "side-raise-hold", "name": "Side raise hold", "kind": "Strength", "dose": "Hold 15s × 2",
+    "lede": "A held arm raise at shoulder height, the endurance Warrior II asks for when your arms start to droop.",
+    "steps": [
+      "Raise your arms out to the sides to shoulder height, as if in Warrior II.",
+      "Hold, keeping your shoulders down away from your ears.",
+      "Rest briefly, then repeat."
+    ],
+    "feel": "On the tops and sides of your shoulders."
+  },
+  "side_lying_external_rotation": {
+    "slug": "side-lying-rotations", "name": "Side-lying rotations", "kind": "Strength", "dose": "12 a side",
+    "lede": "Strengthens the small muscles at the back of the shoulder that keep your arms steady and level.",
+    "steps": [
+      "Lie on your side with your top elbow bent to 90° and pinned to your ribs, forearm across your stomach.",
+      "Keeping the elbow glued to your side, rotate your forearm up toward the ceiling.",
+      "Lower with control.",
+      "Do all your reps on one side, then switch."
+    ],
+    "feel": "At the back of your top shoulder."
+  }
+}

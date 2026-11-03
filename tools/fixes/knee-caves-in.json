@@ -1,0 +1,49 @@
+{
+  "slug": "knee-caves-in",
+  "question": "Why does my knee cave in during yoga poses?",
+  "title": "Knee Caving In During Warrior or Goddess? Why, and What Helps",
+  "meta_description": "Front knee drifting toward your big toe in Warrior I, Warrior II or Goddess? It usually points to weak outer hips. A quick check and two daily exercises.",
+  "hero": "/assets/art_goddess_pose.webp",
+  "hero_alt": "Goddess Pose, seen from the front",
+  "answer": "Usually weak outer hips. The glutes on the outside of your hip hold your knee out over your toes. When they tire, the knee drifts in toward your big toe.",
+  "causes": [
+    {
+      "id": "outer-hips",
+      "action": "Strengthen your outer hips",
+      "outcome": "your knees will track out over your toes.",
+      "why": "The outer glutes rotate your thigh out and hold it there. Weak ones let the knee collapse inward, which loads the inside of the knee.",
+      "check": "Do a slow single-leg squat in front of a mirror. If the knee drifts toward your big toe as you bend, your outer hips are tiring.",
+      "exercises": [
+        "clamshells",
+        "lateral_step_out"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Track your front knee out over your middle toe.",
+    "In Goddess, turn your toes out about 45° so your knees have somewhere to go.",
+    "Come up a little higher. Depth with the knee in line beats depth with it caving."
+  ],
+  "poses": [
+    "warrior-2#outer-hips",
+    "warrior-1#outer-hips",
+    "goddess#outer-hips",
+    "tree#outer-hips"
+  ],
+  "faq": [
+    {
+      "q": "Is it bad if my knee caves in during Warrior II?",
+      "a": "It moves the load to the inside of the knee, which can get uncomfortable over time. Ease off the depth until you can keep it in line."
+    },
+    {
+      "q": "Where should my knee point in Warrior poses?",
+      "a": "Over the middle of your front foot, toward your second or third toe."
+    },
+    {
+      "q": "Why do my knees cave in during Goddess Pose?",
+      "a": "The same outer-hip weakness, made harder by the depth. Turn your toes out more, come up a little, and press your knees back over your toes."
+    }
+  ],
+  "llms_summary": "why the knee caves inward in Warrior I, Warrior II, Goddess and Tree (weak outer hips), a mirror check, and two daily exercises.",
+  "published": "2026-11-03"
+}

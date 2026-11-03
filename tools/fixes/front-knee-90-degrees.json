@@ -1,0 +1,50 @@
+{
+  "slug": "front-knee-90-degrees",
+  "question": "Why can’t I bend my front knee to 90° in Warrior and lunges?",
+  "title": "Can’t Get Your Front Knee to 90° in Warrior II? Why, and What Helps",
+  "meta_description": "Front knee stuck short of 90° in Warrior II, Warrior I or Crescent Lunge? The shape is there, the depth isn’t. It’s usually leg strength. How to check, and two daily exercises.",
+  "hero": "/assets/art_warrior_2.webp",
+  "hero_alt": "Warrior II, seen from the front",
+  "answer": "The shape is there, the depth isn’t, and that usually means leg strength, not technique. Your front thigh and glute have to hold you low for the whole hold.",
+  "causes": [
+    {
+      "id": "legs",
+      "action": "Build quad and glute strength",
+      "outcome": "your front knee will reach a 90° bend.",
+      "why": "A deep lunge holds most of your weight on one bent leg. If those muscles tire, you rise out of it a little at a time, often without noticing.",
+      "check": "Sink to 90° and count your breaths. If you can get there but drift up within a few breaths, it’s strength.",
+      "exercises": [
+        "split_squat",
+        "wall_lunge_hold"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "If your knee is over your ankle but not at 90°, widen your stance.",
+    "Bend your front knee toward 90°, right over your ankle.",
+    "Shorten your holds rather than your depth while you build strength."
+  ],
+  "poses": [
+    "warrior-2#legs",
+    "warrior-1#legs",
+    "crescent-lunge#legs",
+    "extended-side-angle#legs",
+    "chair#legs"
+  ],
+  "faq": [
+    {
+      "q": "Should my front knee go past my toes?",
+      "a": "In Warrior poses, aim for the knee stacked over the ankle. If it shoots past your toes, step your feet wider apart."
+    },
+    {
+      "q": "How deep should my front knee bend in Warrior II?",
+      "a": "Toward a right angle, with your thigh close to parallel to the floor. Anywhere close, held steadily, is good practice."
+    },
+    {
+      "q": "How long until I can hold a deeper lunge?",
+      "a": "Leg strength builds fairly quickly. A few weeks of daily split squats usually makes a noticeable difference."
+    }
+  ],
+  "llms_summary": "why the front knee stops short of 90° in Warrior II, Warrior I, Crescent Lunge and Side Angle (leg strength), how to check, and two daily exercises.",
+  "published": "2026-11-03"
+}

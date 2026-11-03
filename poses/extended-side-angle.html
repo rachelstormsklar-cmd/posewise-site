@@ -24,7 +24,7 @@
    "description": "Four things usually hold back Extended Side Angle, and a daily exercise that fixes each one.",
    "image": "https://posewise.app/assets/art_extended_side_angle.webp",
    "datePublished": "2026-10-06",
-   "dateModified": "2026-10-06",
+   "dateModified": "2026-11-03",
    "author": {
     "@type": "Organization",
     "name": "Posewise",
@@ -186,6 +186,38 @@ h2{margin:36px 0 14px;font-size:22px;font-weight:800;letter-spacing:-.025em;line
 .fix .cue::after{content:"”"}
 .cueonly{font-size:14px;color:var(--accent-deep);margin:4px 0 0}
 
+.kicker a{color:inherit;text-decoration:none}
+.fix .try li a{display:block;color:inherit;text-decoration:none}
+.fix .check{margin:0 0 12px;font-size:14.5px;background:var(--bg);border-radius:12px;padding:10px 12px}
+.fix .check b{color:var(--accent-deep)}
+
+.exhero{margin:22px 0 0;border-radius:22px;background:var(--art);display:flex;justify-content:center;padding:12px}
+.exhero img{display:block;width:100%;max-width:280px;height:auto;aspect-ratio:1}
+.dose{margin:12px 0 0;font-size:15px;color:var(--ink-soft)}
+.dose b{color:var(--accent-deep)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 12px 40px;font-size:16.5px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;background:var(--surface);color:var(--accent-deep);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.feel{margin:4px 0 0;background:var(--surface);border-radius:16px;padding:14px 16px;font-size:15.5px;color:var(--ink-soft)}
+.feel b{color:var(--ink)}
+
+.helps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.helps a{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.helps img{flex:none;width:56px;height:56px;border-radius:14px;background:var(--art);object-fit:contain}
+.helps span{font-size:14.5px;color:var(--ink-soft)}
+.helps b{display:block;font-size:16px;color:var(--ink)}
+.meanwhile{margin:0;padding:0 0 0 20px;color:var(--ink-soft);font-size:16px}
+.meanwhile li{margin:0 0 6px}
+.qlinks{list-style:none;margin:0;padding:0}
+.qlinks li{border-bottom:1px solid var(--line)}
+.qlinks li:first-child{border-top:1px solid var(--line)}
+.qlinks a{display:block;padding:12px 0;font-weight:700;text-decoration:none}
+.qlinks.big a{font-size:17px;padding:16px 0}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.grid a{display:block;background:var(--surface);border-radius:16px;overflow:hidden;color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;line-height:1.3}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.grid span{display:block;padding:8px 10px 10px}
+
 .app{border:1.5px solid var(--accent);border-radius:22px;padding:20px;margin:32px 0 0}
 .app h2{margin:0 0 8px}
 .app p{margin:0 0 16px;color:var(--ink-soft);font-size:16px}
@@ -243,28 +275,28 @@ footer a{text-decoration:none;color:inherit}
   <section class="fix" id="legs">
     <p class="say"><b>Build quad and glute strength</b>, and your front knee will reach a 90° bend.</p>
     <p class="why">The shape is there, the depth isn’t. That usually points to leg strength, not technique.</p>
-    <ul class="try"><li><img src="/assets/ex/split_squat.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Split squats<span>8 a side</span></div></li><li><img src="/assets/ex/goblet_squat.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Goblet squats<span>12 reps</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/split-squats"><img src="/assets/ex/split_squat.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Split squats<span>8 a side</span></div></a></li><li><a href="/exercises/goblet-squats"><img src="/assets/ex/goblet_squat.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Goblet squats<span>12 reps</span></div></a></li></ul>
     <p class="cue">Bend your front knee to 90°, knee over ankle.</p>
   </section>
 
   <section class="fix" id="back-leg">
     <p class="say"><b>Lengthen your inner thighs and quads</b>, and your back leg will straighten.</p>
     <p class="why">Tight groin and quad muscles pull the back knee into a bend.</p>
-    <ul class="try"><li><img src="/assets/ex/adductor_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Side-lunge groin stretch<span>20s a side</span></div></li><li><img src="/assets/ex/standing_quad_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Standing quad stretch<span>20s a side</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/side-lunge-groin-stretch"><img src="/assets/ex/adductor_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Side-lunge groin stretch<span>20s a side</span></div></a></li><li><a href="/exercises/standing-quad-stretch"><img src="/assets/ex/standing_quad_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Standing quad stretch<span>20s a side</span></div></a></li></ul>
     <p class="cue">Press through your back foot and straighten the leg.</p>
   </section>
 
   <section class="fix" id="heel">
     <p class="say"><b>Lengthen your calves</b>, and your back heel will stay planted.</p>
     <p class="why">Tight calves cap how far the back ankle bends, so the heel peels up and the long line breaks.</p>
-    <ul class="try"><li><img src="/assets/ex/calf_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Wall calf stretch<span>20s a side</span></div></li><li><img src="/assets/ex/ankle_dorsiflexion_drill.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Ankle mobility drill<span>10 a side</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/wall-calf-stretch"><img src="/assets/ex/calf_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Wall calf stretch<span>20s a side</span></div></a></li><li><a href="/exercises/ankle-mobility-drill"><img src="/assets/ex/ankle_dorsiflexion_drill.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Ankle mobility drill<span>10 a side</span></div></a></li></ul>
     <p class="cue">Press the outer edge of your back foot down.</p>
   </section>
 
   <section class="fix" id="top-arm">
     <p class="say"><b>Free up your shoulders</b>, and your top arm will extend in one line past your ear.</p>
     <p class="why">When shoulder range runs out, the top arm drifts forward or stops short instead of reaching overhead.</p>
-    <ul class="try"><li><img src="/assets/ex/wall_slides.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Wall slides<span>10 reps</span></div></li><li><img src="/assets/ex/doorway_lat_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Doorway lat stretch<span>20s a side</span></div></li></ul>
+    <ul class="try"><li><a href="/exercises/wall-slides"><img src="/assets/ex/wall_slides.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Wall slides<span>10 reps</span></div></a></li><li><a href="/exercises/doorway-lat-stretch"><img src="/assets/ex/doorway_lat_stretch.webp" alt="" width="160" height="160" loading="lazy"><div class="cap">Doorway lat stretch<span>20s a side</span></div></a></li></ul>
     <p class="cue">Reach your top arm long past your ear.</p>
   </section>
 
@@ -299,15 +331,18 @@ footer a{text-decoration:none;color:inherit}
     <p>Film yourself from the side. Or use Posewise, an iPhone app that measures your Extended Side Angle with the camera, speaks corrections as you hold it, and builds a six-minute daily plan for what it finds.</p>
   </details>
 
-  <p class="meta">Updated October 6, 2026 · General information, not medical advice.<br>More pose guides: <a href="/poses/downward-dog">Downward Dog</a> · <a href="/poses/warrior-2">Warrior II</a> · <a href="/poses/warrior-1">Warrior I</a> · <a href="/poses/upward-dog">Upward Dog</a> · <a href="/poses/chair">Chair Pose</a> · <a href="/poses/crescent-lunge">Crescent Lunge</a> · <a href="/poses/goddess">Goddess Pose</a> · <a href="/poses/triangle">Triangle Pose</a> · <a href="/poses/tree">Tree Pose</a> · <a href="/poses/cobra">Cobra Pose</a> · <a href="/poses/bridge">Bridge Pose</a> · <a href="/poses/mountain">Mountain Pose</a> · <a href="/poses/childs-pose">Child’s Pose</a></p>
+  <p class="meta">Updated November 3, 2026 · General information, not medical advice.<br>More pose guides: <a href="/poses/downward-dog">Downward Dog</a> · <a href="/poses/warrior-2">Warrior II</a> · <a href="/poses/warrior-1">Warrior I</a> · <a href="/poses/upward-dog">Upward Dog</a> · <a href="/poses/chair">Chair Pose</a> · <a href="/poses/crescent-lunge">Crescent Lunge</a> · <a href="/poses/goddess">Goddess Pose</a> · <a href="/poses/triangle">Triangle Pose</a> · <a href="/poses/tree">Tree Pose</a> · <a href="/poses/cobra">Cobra Pose</a> · <a href="/poses/bridge">Bridge Pose</a> · <a href="/poses/mountain">Mountain Pose</a> · <a href="/poses/childs-pose">Child’s Pose</a></p>
 </main>
 
 <footer>
   <div class="fg">
     <span>© 2026 Posewise.</span>
-    <div class="links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:hello@posewise.app">Support</a></div>
+    <div class="links"><a href="/#poses">Poses</a><a href="/exercises/">Exercises</a><a href="/fixes/">Fixes</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:hello@posewise.app">Support</a></div>
   </div>
 </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@amplitude/analytics-browser@2.48.0/lib/scripts/amplitude-min.js"></script>
+<script src="/assets/analytics.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,51 @@
+{
+  "slug": "arms-overhead",
+  "question": "Why can’t I get my arms straight overhead in yoga?",
+  "title": "Can’t Get Your Arms by Your Ears in Yoga? Why, and What Helps",
+  "meta_description": "Arms angling forward in Warrior I, Chair or Downward Dog? Your shoulders are running out of overhead range. A wall check, what to do meanwhile, and two daily exercises.",
+  "hero": "/assets/art_chair.webp",
+  "hero_alt": "Chair Pose, seen from the side",
+  "answer": "Your shoulders run out of overhead range, often because tight lats tie your upper arms down. Your body makes up the difference by arching your low back, angling your arms forward, or shrugging.",
+  "causes": [
+    {
+      "id": "shoulders",
+      "action": "Free up your shoulders",
+      "outcome": "your arms will reach up in line with your ears.",
+      "why": "Reaching overhead needs your shoulder blades to rotate and your lats to lengthen. When either runs short, the arms stop short or the ribs flare to fake it.",
+      "check": "Stand with your back, head and low back against a wall and raise straight arms overhead. If your thumbs can’t reach the wall without your low back arching off it, your shoulders are the limit.",
+      "exercises": [
+        "wall_slides",
+        "doorway_lat_stretch"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Take your hands wider than shoulder-width apart.",
+    "Bend your elbows into a goalpost if your shoulders pinch.",
+    "Keep your ribs drawing in, rather than arching your back to reach."
+  ],
+  "poses": [
+    "warrior-1#shoulders",
+    "chair#shoulders",
+    "crescent-lunge#shoulders",
+    "downward-dog#shoulders",
+    "extended-side-angle#top-arm",
+    "triangle#top-arm"
+  ],
+  "faq": [
+    {
+      "q": "What if my shoulders hurt with my arms overhead?",
+      "a": "Take your hands wider or bend your elbows. Sharp or lingering pain is worth getting checked."
+    },
+    {
+      "q": "Why do my shoulders creep up to my ears?",
+      "a": "When overhead range runs out, shrugging is how the body finds more. Reach up through your fingertips while drawing your shoulder blades down."
+    },
+    {
+      "q": "Should my arms be by my ears in Downward Dog?",
+      "a": "Yes: arms in one line with your torso, ears between your upper arms. If they stop short, bend your knees and push your hips back."
+    }
+  ],
+  "llms_summary": "why your arms won’t reach straight overhead in Warrior I, Chair, Crescent Lunge, Downward Dog, Triangle and Side Angle (shoulder range, tight lats), a wall check, and two daily exercises.",
+  "published": "2026-11-03"
+}

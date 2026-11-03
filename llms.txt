@@ -19,6 +19,62 @@
 - [How to improve your Mountain Pose](https://posewise.app/poses/mountain): the two things that usually hold back Mountain Pose (core control for an upright, stacked torso, and a stiff upper back and neck pushing the head forward), with the alignment rubric and a daily exercise for each.
 - [How to improve your Child’s Pose](https://posewise.app/poses/childs-pose): the two things that usually keep Child’s Pose from feeling restful (tight lats and shoulders making the forward reach work, and a neck that won’t let go), with the alignment rubric and a gentle daily exercise for each.
 
+## Common fixes
+
+- [Why can’t I get my arms straight overhead in yoga?](https://posewise.app/fixes/arms-overhead): why your arms won’t reach straight overhead in Warrior I, Chair, Crescent Lunge, Downward Dog, Triangle and Side Angle (shoulder range, tight lats), a wall check, and two daily exercises.
+- [Why does my back heel lift in Warrior I?](https://posewise.app/fixes/back-heel-lifts-warrior-1): why the back heel lifts in Warrior I and Extended Side Angle (tight calves), a knee-to-wall check, and two daily exercises.
+- [Why does my back knee bend in Warrior II and lunges?](https://posewise.app/fixes/back-knee-bends): why the back knee bends in Warrior II, Side Angle, Crescent Lunge and Warrior I (tight inner thighs, hip flexors or calves), how to tell which, and two daily stretches for each.
+- [Why can’t I balance in Tree Pose?](https://posewise.app/fixes/balance-tree-pose): why you lose your balance in Tree Pose (outer-hip strength, standing-leg strength), a mirror check for each, and two daily exercises apiece.
+- [Why can’t I bend my front knee to 90° in Warrior and lunges?](https://posewise.app/fixes/front-knee-90-degrees): why the front knee stops short of 90° in Warrior II, Warrior I, Crescent Lunge and Side Angle (leg strength), how to check, and two daily exercises.
+- [Why don’t my heels touch the floor in Downward Dog?](https://posewise.app/fixes/heels-dont-touch-down-dog): why heels hover in Downward Dog (tight calves or tight hamstrings), a quick check to tell which, and daily exercises for each.
+- [Why does my knee cave in during yoga poses?](https://posewise.app/fixes/knee-caves-in): why the knee caves inward in Warrior I, Warrior II, Goddess and Tree (weak outer hips), a mirror check, and two daily exercises.
+- [Why does my lower back hurt in Cobra and Upward Dog?](https://posewise.app/fixes/lower-back-hurts-backbends): why the lower back hurts in Cobra and Upward Dog (stiff upper back, pushing too hard through the arms, slack legs), a check for each, and two daily exercises apiece.
+- [Why can’t I straighten my legs in Downward Dog or Triangle?](https://posewise.app/fixes/straighten-legs-down-dog-triangle): why your legs bend in Downward Dog and Triangle (tight hamstrings), how to check, what to do in the pose meanwhile, and two daily stretches.
+- [Why do my wrists hurt in Downward Dog?](https://posewise.app/fixes/wrists-hurt-down-dog): why wrists hurt in Downward Dog and Upward Dog (weight in the heel of the hand, or not enough pressing strength), how to check, and two daily exercises for each.
+
+## Exercises
+
+- [Reclined hamstring stretch](https://posewise.app/exercises/reclined-hamstring-stretch): flexibility. A lying-down hamstring stretch that keeps your back supported, for legs that won’t straighten in Downward Dog or Triangle.
+- [Bent-knee forward fold](https://posewise.app/exercises/bent-knee-forward-fold): flexibility. A relaxed, knees-soft forward fold that eases tight hamstrings without forcing a straight-leg reach.
+- [Wall calf stretch](https://posewise.app/exercises/wall-calf-stretch): flexibility. The classic straight-leg calf stretch, for heels that won’t come down in Downward Dog or Warrior I.
+- [Ankle mobility drill](https://posewise.app/exercises/ankle-mobility-drill): mobility. A knee-to-wall drill that frees up how far your ankle bends, which decides whether your heels stay down in Down Dog, lunges and Chair.
+- [Wall slides](https://posewise.app/exercises/wall-slides): mobility. A shoulder drill that buys the overhead range most standing poses ask for, without letting your low back cheat.
+- [Doorway lat stretch](https://posewise.app/exercises/doorway-lat-stretch): flexibility. A hanging side-body stretch for the lats, the muscles that hold your arms down when a pose asks them to go overhead.
+- [Plank hold](https://posewise.app/exercises/plank-hold): strength. Builds the shoulder and core strength that keeps your arms straight and your weight back in Downward Dog.
+- [Plank to down dog](https://posewise.app/exercises/plank-to-down-dog): strength. A slow transition that builds pressing strength through the exact range Downward Dog uses.
+- [Wrist mobility prep](https://posewise.app/exercises/wrist-mobility-prep): mobility. Circles and gentle rocks that get your wrists ready to take weight, for poses that put you on your hands.
+- [Scapular push-ups](https://posewise.app/exercises/scapular-push-ups): strength. A small push-up that trains your shoulder blades to push the floor away, which takes weight out of your wrists.
+- [Split squats](https://posewise.app/exercises/split-squats): strength. The most direct way to build the front-leg strength that lunges and Warrior poses need to hold a 90° knee.
+- [Wall lunge hold](https://posewise.app/exercises/wall-lunge-hold): strength. A held lunge at the depth Warrior II and Crescent Lunge ask for, so your legs learn to stay there.
+- [Clamshells](https://posewise.app/exercises/clamshells): strength. Targets the outer glutes, the muscles that keep your knees from caving in and your hips level on one leg.
+- [Lateral step-outs](https://posewise.app/exercises/lateral-step-outs): strength. A standing outer-hip exercise that trains your knee to track out over your toes while you’re bent and loaded.
+- [Side-lunge groin stretch](https://posewise.app/exercises/side-lunge-groin-stretch): flexibility. Opens the inner thighs, which pull the back knee into a bend in wide-legged poses and cap how deep you sink in Goddess.
+- [Standing quad stretch](https://posewise.app/exercises/standing-quad-stretch): flexibility. A simple quad stretch for a back knee that won’t straighten in Warrior II, Crescent Lunge or Side Angle.
+- [Dead bugs](https://posewise.app/exercises/dead-bugs): strength. A slow core exercise that trains your trunk to stay still while your arms and legs move, which is what keeps you upright in standing poses.
+- [Glute bridges](https://posewise.app/exercises/glute-bridges): strength. Builds the glute and hamstring strength that lifts your hips in Bridge and steadies your trunk in standing poses.
+- [Side raise hold](https://posewise.app/exercises/side-raise-hold): strength. A held arm raise at shoulder height, the endurance Warrior II asks for when your arms start to droop.
+- [Side-lying rotations](https://posewise.app/exercises/side-lying-rotations): strength. Strengthens the small muscles at the back of the shoulder that keep your arms steady and level.
+- [Goblet squats](https://posewise.app/exercises/goblet-squats): strength. A squat with the weight held at your chest, which keeps you upright and builds the quad and glute strength to sit low.
+- [Low lunge stretch](https://posewise.app/exercises/low-lunge-stretch): flexibility. A kneeling hip flexor stretch for the tightness that tips your pelvis forward, bends your back leg and leans your chest in lunges.
+- [Figure-four stretch](https://posewise.app/exercises/figure-four-stretch): flexibility. A lying-down hip stretch for deep tightness that pulls the back hip open in Warrior I.
+- [Push-up hold](https://posewise.app/exercises/push-up-hold): strength. A hold at the bottom of a push-up that builds the arm strength to straighten your arms and carry your chest in Upward Dog.
+- [Prone chest lifts](https://posewise.app/exercises/prone-chest-lifts): strength. Lifts your chest with your back muscles rather than your arms, the strength that makes a backbend feel light.
+- [Upper-back extensions](https://posewise.app/exercises/upper-back-extensions): mobility. Teaches your upper back to arch, so backbends stop collecting in your low back and your head can stack over your shoulders.
+- [Prone leg lifts](https://posewise.app/exercises/prone-leg-lifts): strength. A face-down glute exercise that teaches your legs to lift and work in backbends, so your low back isn’t carrying them.
+- [Quad sets](https://posewise.app/exercises/quad-sets): strength. A small squeeze that wakes up the muscle on top of your thigh, for a standing leg that softens in Tree or thighs that sag in Upward Dog.
+- [Lat stretch](https://posewise.app/exercises/lat-stretch): flexibility. A kneeling stretch for tight lats, which pull your shoulders forward of your wrists in Upward Dog.
+- [Plank to up dog](https://posewise.app/exercises/plank-to-up-dog): strength. A slow transition that trains your shoulders to stay stacked over your wrists as you move into Upward Dog.
+- [Pelvic tilts](https://posewise.app/exercises/pelvic-tilts): mobility. A small, slow drill that teaches you to control your pelvis, so your low back stops doing work your core should be doing.
+- [Core bracing](https://posewise.app/exercises/core-bracing): strength. A floor drill for holding your low back still while your legs move, the same job your core does in standing and backbending poses.
+- [Floor angels](https://posewise.app/exercises/floor-angels): mobility. A lying-down shoulder drill for even, relaxed arms in goalpost and overhead shapes.
+- [Thread the needle](https://posewise.app/exercises/thread-the-needle): flexibility. A hands-and-knees twist that frees up upper-back rotation, so your chest can turn open in Triangle.
+- [Seated spinal twist](https://posewise.app/exercises/seated-spinal-twist): flexibility. A seated twist for a stiff upper back that keeps your chest facing the floor in side-bending and twisting poses.
+- [Step-downs](https://posewise.app/exercises/step-downs): strength. A single-leg exercise on a stair that builds the standing-leg strength and knee control balance poses depend on.
+- [Chin tucks](https://posewise.app/exercises/chin-tucks): mobility. A tiny movement that brings a forward-drifting head back over your shoulders and keeps your neck long in backbends.
+- [Seated neck release](https://posewise.app/exercises/seated-neck-release): flexibility. A gentle side-neck stretch for a neck that won’t let go in resting poses or under load in Bridge.
+- [Full-body reach](https://posewise.app/exercises/full-body-reach): flexibility. A lying-down lengthening stretch for the lats and shoulders, so a long forward reach feels restful instead of effortful.
+- [Belly breathing](https://posewise.app/exercises/belly-breathing): mobility. Slow breathing into your belly, the simplest way to help your neck and shoulders let go in resting poses.
+
 ## About
 
 - [Home](https://posewise.app/): what Posewise does, the poses it covers, and how to join the beta.

@@ -1,0 +1,47 @@
+{
+  "slug": "back-heel-lifts-warrior-1",
+  "question": "Why does my back heel lift in Warrior I?",
+  "title": "Back Heel Lifting in Warrior I? Why, and What Helps",
+  "meta_description": "Back heel peeling up in Warrior I or Extended Side Angle? It’s tight calves. A quick knee-to-wall check, what to do in the pose meanwhile, and two daily exercises.",
+  "hero": "/assets/art_warrior_1.webp",
+  "hero_alt": "Warrior I, seen from the side",
+  "answer": "Tight calves. With the back heel down, your back ankle has to bend a long way. When your calf runs out of length, the heel peels up or the back knee bends.",
+  "causes": [
+    {
+      "id": "calves",
+      "action": "Lengthen your calves",
+      "outcome": "your back heel will stay down and your back leg will straighten.",
+      "why": "The calf limits how far the ankle bends. A long stance with a grounded heel asks for more than most calves give.",
+      "check": "Face a wall with your toes a hand’s width from it. Bend your knee to touch the wall. If your heel lifts before your knee gets there, your calves are tight.",
+      "exercises": [
+        "calf_stretch",
+        "ankle_dorsiflexion_drill"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Shorten your stance until your heel stays down.",
+    "Turn your back foot out about 45°.",
+    "Press through the outer edge of your back foot."
+  ],
+  "poses": [
+    "warrior-1#calves",
+    "extended-side-angle#heel"
+  ],
+  "faq": [
+    {
+      "q": "Should my back heel be down in Warrior I?",
+      "a": "Yes. Turn your back foot out about 45° and press the heel into the mat. A lifted heel turns the pose into Crescent Lunge."
+    },
+    {
+      "q": "Is it OK to do Warrior I with my heel up?",
+      "a": "That’s Crescent Lunge, which is a fine pose in its own right. For Warrior I, shorten your stance until the heel stays down."
+    },
+    {
+      "q": "Why does my back foot lift in Extended Side Angle?",
+      "a": "The same tight calves. Shorten your stance a little and press the outer edge of your back foot into the mat."
+    }
+  ],
+  "llms_summary": "why the back heel lifts in Warrior I and Extended Side Angle (tight calves), a knee-to-wall check, and two daily exercises.",
+  "published": "2026-11-03"
+}

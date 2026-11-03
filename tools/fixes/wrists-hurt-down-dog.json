@@ -1,0 +1,59 @@
+{
+  "slug": "wrists-hurt-down-dog",
+  "question": "Why do my wrists hurt in Downward Dog?",
+  "title": "Wrists Hurting in Downward Dog? Why, and What Helps",
+  "meta_description": "Wrist pain in Downward Dog or Upward Dog? Usually your weight is in the heel of your hand, or your arms aren’t carrying you yet. How to check, and two daily exercises for each.",
+  "hero": "/assets/art_downward_dog.webp",
+  "hero_alt": "Downward Dog, seen from the side",
+  "answer": "Usually your weight is sinking into the heel of your hand, the most compressed part of a bent wrist. Spreading it across your whole palm, and having the strength to push the floor away, takes most of the pressure off.",
+  "causes": [
+    {
+      "id": "wrists",
+      "action": "Free up your wrists",
+      "outcome": "your weight will spread across your whole palm.",
+      "why": "Stiff wrists and passive shoulders let your weight settle into the heel of the hand instead of spreading through your fingers.",
+      "check": "On hands and knees, notice where you feel the pressure. If it’s mostly at the base of your palm and the base of your index finger lifts, your weight is in the heel of your hand.",
+      "exercises": [
+        "wrist_mobility_prep",
+        "scapular_pushups"
+      ]
+    },
+    {
+      "id": "pressing",
+      "action": "Build pressing strength",
+      "outcome": "your arms will stay straight and your weight will shift back into your legs.",
+      "why": "When your shoulders and core tire, your elbows bend and you lean forward, putting more weight over your wrists.",
+      "check": "Hold Downward Dog for five slow breaths. If your elbows bend or your shoulders creep forward over your hands, pressing strength is the limit.",
+      "exercises": [
+        "plank_hold",
+        "plank_to_downdog"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Spread your fingers wide and press down through the base of your index finger.",
+    "Push the floor away and send your hips up and back, so more weight goes into your legs.",
+    "Pain that’s sharp, or that stays after practice, is worth getting checked."
+  ],
+  "poses": [
+    "downward-dog#wrists",
+    "downward-dog#pressing",
+    "upward-dog#pressing"
+  ],
+  "faq": [
+    {
+      "q": "Should I put my weight in my fingers or my palms?",
+      "a": "Both. Spread it across your whole hand, pressing the base of your index finger and thumb down so the heel of your hand isn’t taking it all."
+    },
+    {
+      "q": "Is it normal for wrists to hurt in yoga?",
+      "a": "Some awareness while they adapt is common. Sharp pain isn’t. Ease off, warm up first, and get it checked if it persists."
+    },
+    {
+      "q": "Can I do Downward Dog on my forearms?",
+      "a": "Yes. Dolphin pose takes the wrists out of it while you build strength and range."
+    }
+  ],
+  "llms_summary": "why wrists hurt in Downward Dog and Upward Dog (weight in the heel of the hand, or not enough pressing strength), how to check, and two daily exercises for each.",
+  "published": "2026-11-03"
+}

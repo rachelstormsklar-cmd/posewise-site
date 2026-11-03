@@ -1,0 +1,71 @@
+{
+  "slug": "lower-back-hurts-backbends",
+  "question": "Why does my lower back hurt in Cobra and Upward Dog?",
+  "title": "Lower Back Pain in Cobra or Upward Dog? Why, and What Helps",
+  "meta_description": "Low back pinching in Cobra or Upward Dog? The bend is collecting in your low back. Three likely reasons, a quick check for each, and two daily exercises apiece.",
+  "hero": "/assets/art_cobra.webp",
+  "hero_alt": "Cobra Pose, seen from the side",
+  "answer": "The bend is collecting in your low back. When your upper back is stiff, the low back, which bends easily, does all the work, and it pinches. Spreading the bend up your spine and keeping your legs working takes the load off.",
+  "causes": [
+    {
+      "id": "upper-back",
+      "action": "Open your upper back",
+      "outcome": "the bend will spread up your spine instead of pinching your low back.",
+      "why": "A stiff upper back, often with tight hip flexors, leaves the low back to make all the arch.",
+      "check": "Sit tall with your hands behind your head and arch back over the back of a chair. If you feel it in your low back rather than between your shoulder blades, your upper back isn’t moving.",
+      "exercises": [
+        "thoracic_extension_mobility",
+        "hip_flexor_stretch"
+      ]
+    },
+    {
+      "id": "push",
+      "action": "Lift with your back, not your hands",
+      "outcome": "your hips will stay grounded as your chest lifts.",
+      "why": "Pushing hard through your arms jacks you up higher than your back can bend, and the low back takes the difference.",
+      "check": "In Cobra, float your hands off the mat for a breath. If you drop, your arms were doing the lifting.",
+      "exercises": [
+        "cobra_prone_lift",
+        "pelvic_tilt_drill"
+      ]
+    },
+    {
+      "id": "legs",
+      "action": "Build glute and leg strength",
+      "outcome": "your thighs will lift and your legs will share the load in Upward Dog.",
+      "why": "When your legs go slack, the thighs drop and the low back holds the shape on its own.",
+      "check": "In Upward Dog, look back at your thighs. If they’re resting on the mat, your legs aren’t carrying their share.",
+      "exercises": [
+        "prone_leg_lift",
+        "quad_sets"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Come lower: lift only as high as your upper back can take you.",
+    "Lead with your chest, not your chin.",
+    "Pain that’s sharp, or that runs down your leg, is a reason to stop and get checked."
+  ],
+  "poses": [
+    "cobra#upper-back",
+    "cobra#pelvis",
+    "upward-dog#upper-back",
+    "upward-dog#legs"
+  ],
+  "faq": [
+    {
+      "q": "What’s the difference between Cobra and Upward Dog?",
+      "a": "In Cobra your hips and thighs stay on the mat and your elbows stay soft. In Upward Dog your arms straighten and your thighs lift, so only your hands and the tops of your feet touch the floor."
+    },
+    {
+      "q": "Should my hips lift off the floor in Cobra?",
+      "a": "No. Keep your hips and thighs grounded and lift only as high as your back allows."
+    },
+    {
+      "q": "Should I squeeze my glutes in backbends?",
+      "a": "Engage them, but don’t clench. Working legs share the load; a hard clench can push the pelvis forward and tighten the low back."
+    }
+  ],
+  "llms_summary": "why the lower back hurts in Cobra and Upward Dog (stiff upper back, pushing too hard through the arms, slack legs), a check for each, and two daily exercises apiece.",
+  "published": "2026-11-03"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "back-knee-bends",
+  "question": "Why does my back knee bend in Warrior II and lunges?",
+  "title": "Back Knee Bending in Warrior II or Crescent Lunge? Why, and What Helps",
+  "meta_description": "Back leg won’t straighten in Warrior II, Crescent Lunge or Side Angle? Tight inner thighs, hip flexors or calves. How to tell which, and two daily stretches for each.",
+  "hero": "/assets/art_crescent_lunge.webp",
+  "hero_alt": "Crescent Lunge, seen from the side",
+  "answer": "Something on the back leg is too tight to let it straighten. In wide-legged poses it’s usually the inner thighs and quads, in lunges the hip flexors and quads, and with the heel down, the calves.",
+  "causes": [
+    {
+      "id": "inner-thighs",
+      "action": "Lengthen your inner thighs and quads",
+      "outcome": "your back leg will straighten in wide-legged poses.",
+      "why": "Warrior II and Side Angle open your legs wide. Tight groin and quad muscles pull the back knee into a bend to ease the stretch.",
+      "check": "Step into a wide side lunge. If the straight leg’s inner thigh pulls hard before you get low, it’s your inner thighs.",
+      "exercises": [
+        "adductor_stretch",
+        "standing_quad_stretch"
+      ]
+    },
+    {
+      "id": "hip-flexors",
+      "action": "Lengthen your hip flexors and quads",
+      "outcome": "your back leg will straighten and your torso will stay tall in lunges.",
+      "why": "In Crescent Lunge the back hip opens forward. Tight hip flexors bend the knee and tip the pelvis, so the chest leans in.",
+      "check": "Kneel in a low lunge with your torso upright. If the front of your back hip pulls hard before your hips move forward, it’s your hip flexors.",
+      "exercises": [
+        "hip_flexor_stretch",
+        "standing_quad_stretch"
+      ]
+    },
+    {
+      "id": "calves",
+      "action": "Lengthen your calves",
+      "outcome": "your back leg will straighten with the heel down.",
+      "why": "In Warrior I the back heel is grounded. Tight calves pull the knee into a bend to take the stretch off.",
+      "check": "Face a wall with your toes a hand’s width from it and bend your knee to touch it. If your heel lifts first, it’s your calves.",
+      "exercises": [
+        "calf_stretch",
+        "ankle_dorsiflexion_drill"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Lift your back kneecap and press the back of your knee toward straight.",
+    "Shorten your stance a little until the back leg can straighten."
+  ],
+  "poses": [
+    "warrior-2#back-leg",
+    "extended-side-angle#back-leg",
+    "crescent-lunge#hip-flexors",
+    "warrior-1#calves"
+  ],
+  "faq": [
+    {
+      "q": "Should my back knee be straight in Crescent Lunge?",
+      "a": "Yes, straight and strong, pressing back through the heel. If it won’t straighten, shorten your stance."
+    },
+    {
+      "q": "Should I lock my back knee?",
+      "a": "No. Straight, with the thigh muscles working, not pushed back into the joint."
+    },
+    {
+      "q": "Can a bent back knee hurt?",
+      "a": "It usually just shifts the work and breaks the line of the pose. Ease into straighter as the stretches take effect."
+    }
+  ],
+  "llms_summary": "why the back knee bends in Warrior II, Side Angle, Crescent Lunge and Warrior I (tight inner thighs, hip flexors or calves), how to tell which, and two daily stretches for each.",
+  "published": "2026-11-03"
+}

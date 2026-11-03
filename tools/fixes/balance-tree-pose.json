@@ -1,0 +1,58 @@
+{
+  "slug": "balance-tree-pose",
+  "question": "Why can’t I balance in Tree Pose?",
+  "title": "Can’t Balance in Tree Pose? Why, and What Helps",
+  "meta_description": "Wobbling in Tree Pose? Balance on one leg is mostly hip strength. Two likely reasons, a mirror check for each, and two daily exercises apiece.",
+  "hero": "/assets/art_tree.webp",
+  "hero_alt": "Tree Pose, seen from the front",
+  "answer": "Balance on one leg is mostly hip strength. The glutes on the side of your standing hip hold your pelvis level. When they’re weak, your hips tip, your torso leans to compensate, and you wobble.",
+  "causes": [
+    {
+      "id": "outer-hips",
+      "action": "Strengthen your outer hips",
+      "outcome": "your hips will stay level and your torso will stay centered.",
+      "why": "On one leg, the standing-side glutes stop the opposite hip from dropping. When they tire, your whole body shifts sideways to find balance.",
+      "check": "Stand on one leg in front of a mirror for 30 seconds. If the lifted-leg hip drops or you lean over your standing leg, it’s your outer hip.",
+      "exercises": [
+        "clamshells",
+        "lateral_step_out"
+      ]
+    },
+    {
+      "id": "standing-leg",
+      "action": "Build quad strength",
+      "outcome": "your standing leg will stay straight and strong.",
+      "why": "A standing knee that softens, or locks back and forth, keeps shifting your base. Small shifts at the knee become big wobbles at the head.",
+      "check": "Hold the pose and watch your standing knee. If it softens or snaps back as you hold, it’s single-leg strength.",
+      "exercises": [
+        "quad_sets",
+        "step_down"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Fix your gaze on one point that doesn’t move.",
+    "Press your foot and inner leg into each other.",
+    "Place your foot on your calf or inner thigh, never on your knee."
+  ],
+  "poses": [
+    "tree#outer-hips",
+    "tree#standing-leg"
+  ],
+  "faq": [
+    {
+      "q": "Why does my foot slide down in Tree Pose?",
+      "a": "Press foot and leg into each other with equal force. On bare skin, try your foot lower on the calf, or practice on a non-slip surface."
+    },
+    {
+      "q": "Can I put my foot on my knee in Tree Pose?",
+      "a": "No. Place it above or below the knee, on the inner thigh or calf, so there’s no sideways pressure on the joint."
+    },
+    {
+      "q": "Is it normal to wobble in Tree Pose?",
+      "a": "Yes. Small wobbles are your balance working. They shrink as your hips and standing leg get stronger."
+    }
+  ],
+  "llms_summary": "why you lose your balance in Tree Pose (outer-hip strength, standing-leg strength), a mirror check for each, and two daily exercises apiece.",
+  "published": "2026-11-03"
+}

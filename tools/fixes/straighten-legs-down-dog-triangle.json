@@ -1,0 +1,47 @@
+{
+  "slug": "straighten-legs-down-dog-triangle",
+  "question": "Why can’t I straighten my legs in Downward Dog or Triangle?",
+  "title": "Can’t Straighten Your Legs in Downward Dog or Triangle?",
+  "meta_description": "Knees bending in Downward Dog or Triangle? It’s almost always tight hamstrings. How to check, what to do in the pose meanwhile, and two daily stretches.",
+  "hero": "/assets/art_triangle.webp",
+  "hero_alt": "Triangle Pose, seen from the front",
+  "answer": "Almost always tight hamstrings. They stop the hinge at your hips, so your knees bend or your back rounds to make up the difference. Until they ease, bending is the right call.",
+  "causes": [
+    {
+      "id": "hamstrings",
+      "action": "Lengthen your hamstrings",
+      "outcome": "your legs will straighten as you hinge, with your back long.",
+      "why": "Both poses fold you forward over straight legs. When the hamstrings run out of length, the pelvis tips under and something else gives: the knees, or the back.",
+      "check": "Lie on your back and lift one straight leg. If it stops well short of vertical, or your other leg lifts off the floor, your hamstrings are the limit.",
+      "exercises": [
+        "reclined_hamstring_stretch",
+        "forward_fold_hamstring_release"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "In Downward Dog, bend your knees. A long back matters more than straight legs.",
+    "In Triangle, bring your bottom hand higher up your shin, or onto a block.",
+    "Straighten your legs without locking your knees."
+  ],
+  "poses": [
+    "downward-dog#hamstrings",
+    "triangle#hamstrings"
+  ],
+  "faq": [
+    {
+      "q": "Is it OK to bend my knees in Downward Dog?",
+      "a": "Yes. Bent knees with a long, flat back is better than straight legs with a rounded back. Straighten them gradually as your hamstrings ease."
+    },
+    {
+      "q": "Should my hand touch the floor in Triangle?",
+      "a": "No. Rest it on your shin or a block, wherever both legs can stay straight and your chest can stay open."
+    },
+    {
+      "q": "How long does it take to loosen tight hamstrings?",
+      "a": "Stretching daily usually brings noticeable change within a few weeks. Short, regular holds work better than occasional long ones."
+    }
+  ],
+  "llms_summary": "why your legs bend in Downward Dog and Triangle (tight hamstrings), how to check, what to do in the pose meanwhile, and two daily stretches.",
+  "published": "2026-11-03"
+}

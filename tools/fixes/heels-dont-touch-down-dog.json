@@ -1,0 +1,57 @@
+{
+  "slug": "heels-dont-touch-down-dog",
+  "question": "Why don’t my heels touch the floor in Downward Dog?",
+  "title": "Heels Not Touching in Downward Dog? Why, and What Helps",
+  "meta_description": "Heels hovering in Downward Dog? It’s usually tight calves, sometimes tight hamstrings. A quick check to tell which, and two daily exercises for each.",
+  "hero": "/assets/art_downward_dog.webp",
+  "hero_alt": "Downward Dog, seen from the side",
+  "answer": "Usually tight calves, sometimes tight hamstrings. And your heels don’t need to touch: a long, flat back matters more. Heels reaching toward the floor is the bonus.",
+  "causes": [
+    {
+      "id": "calves",
+      "action": "Lengthen your calves",
+      "outcome": "your heels will reach closer to the floor.",
+      "why": "Your calves cap how far your ankle can bend. When they’re short, your heels hover however hard you press them down.",
+      "check": "Bend your knees a lot. If your heels still won’t come down, it’s your calves.",
+      "exercises": [
+        "calf_stretch",
+        "ankle_dorsiflexion_drill"
+      ]
+    },
+    {
+      "id": "hamstrings",
+      "action": "Lengthen your hamstrings",
+      "outcome": "your legs will straighten without your back rounding.",
+      "why": "Tight hamstrings pull your pelvis under. You bend your knees or round your back to make room, and your heels lift.",
+      "check": "Bend your knees. If your heels drop closer and your back flattens, your hamstrings are the limit.",
+      "exercises": [
+        "reclined_hamstring_stretch",
+        "forward_fold_hamstring_release"
+      ]
+    }
+  ],
+  "meanwhile": [
+    "Bend your knees and send your hips up and back. A long back first, heels second.",
+    "Pedal your feet, bending one knee then the other, to warm up your calves."
+  ],
+  "poses": [
+    "downward-dog#calves",
+    "downward-dog#hamstrings"
+  ],
+  "faq": [
+    {
+      "q": "Is it bad if my heels don’t touch in Downward Dog?",
+      "a": "No. Plenty of experienced practitioners never get their heels down. Heels lifted with a long, flat back is better Downward Dog than heels down with a rounded back."
+    },
+    {
+      "q": "Should I walk my feet closer to get my heels down?",
+      "a": "A slightly shorter stance helps, but too short turns the pose into a fold. Keep enough length that your back stays flat."
+    },
+    {
+      "q": "How long until my heels reach the floor?",
+      "a": "It depends on your build. Daily calf work changes ankle range over weeks, not days, and some people’s heels never fully reach the floor. That’s normal."
+    }
+  ],
+  "llms_summary": "why heels hover in Downward Dog (tight calves or tight hamstrings), a quick check to tell which, and daily exercises for each.",
+  "published": "2026-11-03"
+}
