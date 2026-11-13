@@ -43,9 +43,9 @@
   };
 
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href*="testflight.apple.com"]');
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
     if (!a) return;
-    amp.track('Site TestFlight Clicked', { page: page, button: a.id || 'link', source: source() });
+    amp.track('Site App Store Clicked', { page: page, button: a.id || 'link', source: source() });
     amp.flush();
   });
 

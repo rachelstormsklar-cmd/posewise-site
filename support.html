@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Posewise</title>
+<meta name="description" content="Help with the Posewise app: getting set up, common questions, and how to contact us.">
+<meta name="apple-itunes-app" content="app-id=6829785525">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#EAF4F3; --art:#EAF4F3; --line:#D2E4E2;
+  --ink:#0E2A2E; --ink-soft:#4E6B6E; --ink-faint:#6A8689;
+  --accent:#0F7C82; --accent-deep:#0A5F64; --wash:#D7EBEA;
+  --shadow:rgba(0,0,0,.13); --shadow-big:rgba(0,0,0,.22);
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --logo-l:1; --logo-d:0;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B1F21; --surface:#14302F; --art:#14302F; --line:#24474A;
+  --ink:#E6F1F0; --ink-soft:#9FBCBA; --ink-faint:#7A9998;
+  --accent:#5FC9CD; --accent-deep:#8ADDE0; --wash:#1A3C3E;
+  --shadow:rgba(0,0,0,.5); --shadow-big:rgba(0,0,0,.64);
+  --logo-l:0; --logo-d:1;
+}}
+:root[data-theme="dark"]{
+  --bg:#0B1F21; --surface:#14302F; --art:#14302F; --line:#24474A;
+  --ink:#E6F1F0; --ink-soft:#9FBCBA; --ink-faint:#7A9998;
+  --accent:#5FC9CD; --accent-deep:#8ADDE0; --wash:#1A3C3E;
+  --shadow:rgba(0,0,0,.5); --shadow-big:rgba(0,0,0,.64);
+  --logo-l:0; --logo-d:1;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-deep)}
+:root[data-theme="dark"] a, @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:760px;padding:0 20px;margin:0 auto}
+
+nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px;padding:0 20px;max-width:1120px;margin:0 auto}
+.logowrap{position:relative;width:118px;height:29px;flex:none;display:block}
+.logowrap div{position:absolute;inset:0;background-repeat:no-repeat;background-position:left center;background-size:contain}
+.logo-dark{background-image:url(assets/logo_dark.webp)}
+.logo-light{background-image:url(assets/logo_light.webp)}
+.navback{font-size:14.5px;font-weight:600;color:var(--ink-soft);text-decoration:none}
+
+.legalhead{padding:44px 0 30px;border-bottom:1px solid var(--line)}
+.legalhead .kicker{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.legalhead h1{margin:0 0 10px;font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1.08}
+.legalhead p{margin:0;color:var(--ink-soft);font-size:15px}
+
+.betanote{background:var(--wash);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:26px 0;font-size:15px;color:var(--ink-soft)}
+.betanote b{color:var(--ink)}
+
+article{padding:36px 0 80px}
+article h2{font-size:21px;font-weight:800;letter-spacing:-.02em;margin:38px 0 12px}
+article h2:first-child{margin-top:0}
+article p{margin:0 0 14px;color:var(--ink-soft);font-size:16px;line-height:1.6}
+article ul{margin:0 0 14px;padding-left:20px;color:var(--ink-soft);font-size:16px;line-height:1.6}
+article li{margin:0 0 8px}
+article strong{color:var(--ink);font-weight:700}
+.placeholder{background:rgba(197,138,64,.16);color:#8a5a1f;border-radius:5px;padding:1px 5px;font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .placeholder{background:rgba(240,180,90,.18);color:#f0c383}}
+:root[data-theme="dark"] .placeholder{background:rgba(240,180,90,.18);color:#f0c383}
+
+article h3{font-size:17px;font-weight:700;margin:24px 0 8px}
+.tablewrap{overflow-x:auto;margin:0 0 14px}
+article table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5;color:var(--ink-soft)}
+article th,article td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+article th{color:var(--ink);font-weight:700}
+.address{font-style:normal;color:var(--ink-soft);font-size:16px;line-height:1.6}
+
+footer{padding:40px 0 56px;color:var(--ink-faint);font-size:14px;border-top:1px solid var(--line)}
+footer .fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start;max-width:1120px;margin:0 auto;padding:0 20px}
+footer .links{display:flex;gap:20px;font-weight:600;margin-top:14px}
+footer a{text-decoration:none;color:inherit}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 26px;border-radius:999px;margin:4px 0 6px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cta{color:#0B1F21}}
+:root[data-theme="dark"] .cta{color:#0B1F21}
+.contact{background:var(--wash);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:0 0 10px}
+.contact p{margin:0 0 6px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a href="index.html" class="logowrap" aria-label="Posewise">
+      <div class="logo-light" style="opacity:var(--logo-l)"></div>
+      <div class="logo-dark" style="opacity:var(--logo-d)"></div>
+    </a>
+    <a class="navback" href="index.html">← Back to posewise.app</a>
+  </div>
+</nav>
+
+<div class="legalhead">
+  <div class="wrap">
+    <p class="kicker">Help</p>
+    <h1>Posewise support</h1>
+    <p>Questions, problems or feedback about the Posewise app</p>
+  </div>
+</div>
+
+<article>
+  <div class="wrap">
+
+    <div class="contact">
+      <p><strong>Email us at <a href="mailto:hello@posewise.app">hello@posewise.app</a>.</strong></p>
+      <p>In the app, you can also use Settings → Send Feedback, or shake your phone, to send a note with a screenshot of the screen you're on.</p>
+    </div>
+
+    <h2>Getting started</h2>
+    <h3>What do I need?</h3>
+    <p>An iPhone running iOS 16 or later, and enough floor space for your phone to see your whole body. Posewise is free on the App Store.</p>
+    <a class="cta" id="support-appstore" href="https://apps.apple.com/app/id6829785525" rel="noopener">Download on the App Store</a>
+    <h3>How should I set up my phone?</h3>
+    <p>Stand your phone up a few steps away so your whole body fits on screen, head to feet. Some poses are measured from the side and some from the front; follow the setup screen in the app for each one. Good, even light helps it see you clearly.</p>
+    <h3>Do I need an account?</h3>
+    <p>You can sign in with Apple or with an email and password. Your account backs up your pose history and plan so they aren't lost if you change phones or reinstall the app.</p>
+
+    <h2>Common questions</h2>
+    <h3>Is my camera video uploaded?</h3>
+    <p>No. Your camera feed is analyzed on your phone and never leaves it. See the <a href="privacy.html">privacy policy</a> for exactly what is stored.</p>
+    <h3>The app isn't picking up my pose.</h3>
+    <p>Step back until your hands and feet are both in the frame, make sure the room is well lit, and avoid loose clothing that hides your knees and elbows. If it still has trouble, send us a note from Settings → Send Feedback.</p>
+    <h3>The app can't use my camera.</h3>
+    <p>Open the iPhone Settings app, scroll to Posewise, and turn on Camera.</p>
+    <h3>I have an invite code from a friend.</h3>
+    <p>Enter it when you create your account in the app.</p>
+    <h3>How do I turn off analytics?</h3>
+    <p>In the app, go to Settings → Share Usage Data.</p>
+    <h3>How do I delete my account?</h3>
+    <p>In the app, go to Settings → Delete Account. This permanently deletes your account and the data backed up with it. Deleting the app on its own removes only the data on your phone.</p>
+
+    <h2>A note on safety</h2>
+    <p>Posewise gives general guidance on yoga alignment and exercises. It isn't medical advice. Stop if anything hurts, and check with a doctor or physical therapist before starting if you have an injury or health condition.</p>
+
+  </div>
+</article>
+
+<footer>
+  <div class="fg">
+    <div>
+      <a href="index.html" class="logowrap" style="width:112px;height:28px" aria-label="Posewise"><div class="logo-light" style="opacity:var(--logo-l)"></div><div class="logo-dark" style="opacity:var(--logo-d)"></div></a>
+      <p style="margin:12px 0 0">© 2026 Posewise.</p>
+    </div>
+    <div class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@amplitude/analytics-browser@2.48.0/lib/scripts/amplitude-min.js"></script>
+<script src="/assets/analytics.js"></script>
+</body>
+</html>

@@ -11,6 +11,7 @@
 <meta property="og:url" content="https://posewise.app/">
 <meta property="og:image" content="https://posewise.app/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6829785525">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
@@ -251,7 +252,7 @@ nav .navcta{padding:10px 16px;font-size:14px}
       <a href="#how">How it works</a>
       <a href="#poses">Poses</a>
     </div>
-    <a class="btn primary navcta" href="#join">Join the beta</a>
+    <a class="btn primary navcta" id="nav-appstore" href="https://apps.apple.com/app/id6829785525" rel="noopener">Get the app</a>
   </div>
 </nav>
 
@@ -273,9 +274,9 @@ nav .navcta{padding:10px 16px;font-size:14px}
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2.1"/><path d="M12 6.8v6.1"/><path d="M5.6 10.2h12.8"/><path d="M12 12.9 8.2 20M12 12.9 15.8 20"/></svg><span>Guided strength and flexibility workouts, built for you</span></li>
       </ul>
       <div class="hcta">
-        <a class="btn primary" href="#join">Join the beta</a>
+        <a class="btn primary" id="hero-appstore" href="https://apps.apple.com/app/id6829785525" rel="noopener">Download on the App Store</a>
       </div>
-      <p class="small">Free during beta · Built for iOS</p>
+      <p class="small">Free · iPhone</p>
     </div>
     <div class="hphone"><div class="ph"><div class="sc"><img src="assets/app_camera.webp" alt="Posewise camera view showing a Downward Dog pose with live pose analysis"></div></div></div>
   </div>
@@ -339,8 +340,8 @@ nav .navcta{padding:10px 16px;font-size:14px}
     </div>
 
     <div style="margin-top:56px">
-      <a class="btn primary" href="#join">Join the beta</a>
-      <p class="small">Free during beta · Built for iOS</p>
+      <a class="btn primary" id="how-appstore" href="https://apps.apple.com/app/id6829785525" rel="noopener">Download on the App Store</a>
+      <p class="small">Free · iPhone</p>
     </div>
   </div>
 </section>
@@ -373,18 +374,18 @@ nav .navcta{padding:10px 16px;font-size:14px}
 <section id="join">
   <div class="wrap ctain">
     <div>
-      <p class="kicker">Now on TestFlight</p>
-      <h2>The beta is open.</h2>
-      <p>Posewise is free to try on iPhone through TestFlight, Apple’s app for beta testing. On your iPhone: tap the button and install TestFlight. Then come back here and tap the button again to open Posewise in TestFlight.</p>
+      <p class="kicker">Now on the App Store</p>
+      <h2>Get Posewise.</h2>
+      <p>Posewise is free on the App Store for iPhone. Download it, check your first pose, and get a plan built around what it finds.</p>
     </div>
     <div class="signup">
-      <a class="btn primary" id="tf" style="width:100%" href="https://testflight.apple.com/join/syZbtZp5" rel="noopener">Get the beta on TestFlight</a>
-      <p class="small">Free during beta · iPhone · Tap twice if you’re new to TestFlight</p>
+      <a class="btn primary" id="appstore" style="width:100%" href="https://apps.apple.com/app/id6829785525" rel="noopener">Download on the App Store</a>
+      <p class="small">Free · iPhone · iOS 16 or later</p>
       <form action="https://formsubmit.co/beta@posewise.app" method="POST" style="display:grid;gap:10px;margin-top:22px">
         <p class="small" style="margin:0">Not on your iPhone right now? Leave your email and we’ll send you the link.</p>
         <input type="email" name="email" placeholder="Email address" autocomplete="email" required aria-label="Email address">
         <input type="hidden" name="source" id="source" value="direct">
-        <input type="hidden" name="_subject" id="subject" value="New Posewise beta signup">
+        <input type="hidden" name="_subject" id="subject" value="New Posewise link request">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_next" value="https://posewise.app/thanks">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -400,12 +401,12 @@ nav .navcta{padding:10px 16px;font-size:14px}
       <a href="#top" class="logowrap" style="width:112px;height:28px" aria-label="Posewise"><svg role="img" aria-label="Posewise"><use href="#pw-logo"/></svg></a>
       <p style="margin:12px 0 0">© 2026 Posewise.</p>
     </div>
-    <div class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@posewise.app">Support</a></div>
+    <div class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div>
   </div>
 </footer>
 
 <script>
-// Tags each beta signup with the ad or link that brought the visitor in, e.g. "meta / beta_pmf / live-cue".
+// Tags each "email me the link" request with the ad or link that brought the visitor in, e.g. "meta / beta_pmf / live-cue".
 // First touch wins and is kept 30 days, so someone who lands from an ad, reads a pose guide and comes back
 // via /#join still counts for that ad. Values are reduced to [a-z0-9_-] so the field can't carry anything else.
 (function () {
@@ -421,7 +422,7 @@ nav .navcta{padding:10px 16px;font-size:14px}
   } catch (e) {}
   if (!source) return;
   document.getElementById('source').value = source;
-  document.getElementById('subject').value = 'New Posewise beta signup (' + source + ')';
+  document.getElementById('subject').value = 'New Posewise link request (' + source + ')';
 })();
 </script>
 

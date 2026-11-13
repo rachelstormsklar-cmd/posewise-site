@@ -17,7 +17,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 SITE = "https://posewise.app"
-UPDATED = "2026-11-03"
+UPDATED = "2026-11-13"
 UPDATED_TEXT = "November 3, 2026"
 
 # Home page grid order, so "More guides" and llms.txt read in the same order as the site.
@@ -138,8 +138,8 @@ def page(p, others):
 {"".join(fix(f) for f in p["fixes"])}{cues}  <section class="app" id="check-your-form">
     <h2>Not sure which one is yours?</h2>
     <p>Posewise watches your {esc(name)} through your iPhone camera, tells you which of these is holding you back, and builds a six-minute daily plan to fix it. Video never leaves your phone.</p>
-    <a class="btn" href="/#join">Join the beta</a>
-    <p class="small">Free during the beta · iPhone</p>
+    <a class="btn" href="https://apps.apple.com/app/id6829785525" rel="noopener">Download on the App Store</a>
+    <p class="small">Free on the App Store · iPhone</p>
   </section>
 
   <h2>Quick answers</h2>
@@ -220,8 +220,8 @@ def cta(heading, body):
     return f'''  <section class="app" id="check-your-form">
     <h2>{heading}</h2>
     <p>{body}</p>
-    <a class="btn" href="/#join">Join the beta</a>
-    <p class="small">Free during the beta · iPhone</p>
+    <a class="btn" href="https://apps.apple.com/app/id6829785525" rel="noopener">Download on the App Store</a>
+    <p class="small">Free on the App Store · iPhone</p>
   </section>
 
 '''
@@ -434,7 +434,7 @@ def main():
         "Common yoga pose problems, what usually causes each one, a quick check to tell which, and the exercises that fix it.",
         fix_list, "Common fixes"))
 
-    urls = ([f"{SITE}/"] + [f'{SITE}/poses/{p["slug"]}' for p in ordered]
+    urls = ([f"{SITE}/", f"{SITE}/support"] + [f'{SITE}/poses/{p["slug"]}' for p in ordered]
             + [f"{SITE}/fixes/"] + [f'{SITE}/fixes/{q["slug"]}' for q in fixes]
             + [f"{SITE}/exercises/"] + [f'{SITE}/exercises/{x["slug"]}' for x in exercises])
     (ROOT / "sitemap.xml").write_text(

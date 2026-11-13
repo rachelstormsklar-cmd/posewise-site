@@ -1,6 +1,6 @@
 # Posewise
 
-> Posewise is an iPhone app that uses the phone's camera to check yoga pose alignment. It measures joint angles from the side or front, speaks corrections out loud while you hold the pose, and builds a short daily workout (about six minutes) of the strength, flexibility and mobility exercises that address the specific faults it found. Pose detection runs on the device; no video is uploaded. It covers 14 poses and is currently in a free public beta on TestFlight: https://testflight.apple.com/join/syZbtZp5
+> Posewise is an iPhone app that uses the phone's camera to check yoga pose alignment. It measures joint angles from the side or front, speaks corrections out loud while you hold the pose, and builds a short daily workout (about six minutes) of the strength, flexibility and mobility exercises that address the specific faults it found. Pose detection runs on the device; no video is uploaded. It covers 14 poses and is free on the App Store for iPhone (iOS 16 or later): https://apps.apple.com/app/id6829785525
 
 ## Pose guides
 
@@ -77,4 +77,5 @@
 
 ## About
 
-- [Home](https://posewise.app/): what Posewise does, the poses it covers, and how to join the beta.
+- [Home](https://posewise.app/): what Posewise does, the poses it covers, and where to download it on the App Store.
+- [Support](https://posewise.app/support): setup help, common questions and how to contact us.
