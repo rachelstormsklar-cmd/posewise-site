@@ -60,7 +60,7 @@ h3{font-size:26px;letter-spacing:-.03em;line-height:1.12}
 /* phone */
 .ph{background:#061214;border-radius:38px;padding:8px;box-shadow:0 20px 44px var(--shadow-big);width:100%;max-width:290px;margin:0 auto}
 .ph .sc{width:100%;aspect-ratio:760/1652;border-radius:31px;background-color:var(--bg);overflow:hidden}
-.ph .sc img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.ph .sc img,.ph .sc video{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
 
 /* nav */
 nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -278,7 +278,21 @@ nav .navcta{padding:10px 16px;font-size:14px}
       </div>
       <p class="small">Free · iPhone</p>
     </div>
-    <div class="hphone"><div class="ph"><div class="sc"><img src="assets/app_camera.webp" alt="Posewise camera view showing a Downward Dog pose with live pose analysis"></div></div></div>
+    <!-- Header video: a silent 7-second loop rendered by tools/header_video. Its poster is the loop's first frame, the
+         live cue, so a visitor who gets no playback (reduced motion, Low Power Mode, no JavaScript) sees the finished state. -->
+    <div class="hphone"><div class="ph"><div class="sc">
+      <video id="hero-video" muted loop playsinline preload="none" poster="assets/header_poster.webp" aria-label="Posewise camera view: a Downward Dog pose is measured, then a live cue says to reach the arms further">
+        <source src="assets/header.webm" type="video/webm">
+        <source src="assets/header.mp4" type="video/mp4">
+      </video>
+    </div></div></div>
+    <script>
+    (function (v) {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    })(document.getElementById('hero-video'));
+    </script>
   </div>
 </header>
 

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>Header video scene</title>
+<!--
+  The home page's header video, as code. Every frame is a pure function of time — `render(t)` — so
+  render.mjs can step through it frame by frame and the output never drops or doubles a frame.
+  Open this file directly to preview it looping in real time; ?t=3.2 freezes it on one moment.
+
+  The stage is one iPhone screen in points (393×854). render.mjs captures it at 680/393 device pixels
+  per point so frames come out the same 680×1478 as the app screenshots in assets/.
+
+  Story, as a loop: live cue → assessment → today's plan → progress → re-measure (scan) → live cue.
+  It opens on the live cue so the poster frame, and what a visitor sees when autoplay is off, is the
+  camera at its most readable. The three app screens are the App Store set's screenshots
+  (posewise/docs/app-store/source-v2/assets), converted with: cwebp -q 88 -resize 680 1478.
+-->
+<style>
+:root{
+  --ink:#0E2A2E; --warning:#A64F14; --warning-wash:#FCEFD9; --skeleton:#5FC9CD;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:393px;height:854px;overflow:hidden;background:#fff;font-family:var(--sans);-webkit-font-smoothing:antialiased;color:var(--ink)}
+.stage{position:relative;width:393px;height:854px;overflow:hidden;background:#000}
+.screen{position:absolute;inset:0;background:#fff;overflow:hidden}
+.screen>img.shot{position:absolute;inset:0;width:100%;height:100%;display:block}
+.dim{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.tap{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(14,42,46,.18);box-shadow:0 0 0 2px rgba(14,42,46,.25);opacity:0}
+.tap.light{background:rgba(255,255,255,.5);box-shadow:0 0 0 2px rgba(255,255,255,.8)}
+
+#scan{position:absolute;top:300px;height:260px;width:70px;margin-left:-35px;opacity:0;
+  -webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);
+  background:linear-gradient(90deg,rgba(95,201,205,0) 0%,rgba(95,201,205,.38) 70%,rgba(255,255,255,.9) 96%,rgba(95,201,205,0) 100%)}
+.joint{position:absolute;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(95,201,205,.6);opacity:0}
+.ring{position:absolute;left:145.1px;top:445.6px;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:2.5px solid #F2A05A;opacity:0}
+.card{position:absolute;left:14.5px;right:14.5px;top:612.5px;border-radius:23px;padding:17px 18px 18px}
+#measuring{background:rgba(28,34,36,.46);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border:1px solid rgba(255,255,255,.18);color:#fff}
+#measuring .lab{font-size:12px;font-weight:800;letter-spacing:.8px;color:var(--skeleton);display:flex;align-items:center;gap:7px}
+#measuring .lab i{width:7px;height:7px;border-radius:50%;background:var(--skeleton)}
+#measuring p{font-size:19px;font-weight:700;letter-spacing:-.2px;line-height:1.22;margin-top:9px}
+#cue{background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+#cue .lab{display:flex;align-items:center;gap:7px}
+#cue .chip{font-size:12px;font-weight:800;letter-spacing:.8px;color:var(--warning);background:var(--warning-wash);padding:4px 9px;border-radius:9px}
+#cue svg{width:17px;height:14px}
+#cue p{font-size:21px;font-weight:800;letter-spacing:-.3px;line-height:1.18;margin-top:9px;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="stage">
+  <!-- Camera: the live cue at the loop point; "Measuring" and the scan when it comes back as a re-measure -->
+  <section class="screen" id="cam">
+    <img class="shot" src="camera_clean.webp" alt="">
+    <div id="scan"></div>
+    <i class="joint" style="left:59.5px;top:527px"></i>
+    <i class="joint" style="left:93px;top:493px"></i>
+    <i class="joint" style="left:145.1px;top:445.6px"></i>
+    <i class="joint" style="left:226.6px;top:356px"></i>
+    <i class="joint" style="left:286.7px;top:449px"></i>
+    <i class="joint" style="left:335.2px;top:517.3px"></i>
+    <i class="ring"></i><i class="ring"></i>
+    <div class="card" id="measuring">
+      <div class="lab"><i></i>MEASURING</div>
+      <p>Stay in this pose and keep still — measuring your form now.</p>
+    </div>
+    <div class="card" id="cue">
+      <div class="lab"><span class="chip">LIVE CUE</span>
+        <svg viewBox="0 0 17 14" fill="none"><path d="M1 4.6h3L8 1.2v11.6L4 9.4H1z" fill="rgba(14,42,46,.55)"/><path class="w1" d="M10.8 4.4a3.5 3.5 0 0 1 0 5.2" stroke="rgba(14,42,46,.55)" stroke-width="1.6" stroke-linecap="round"/><path class="w2" d="M13.3 2.2a6.6 6.6 0 0 1 0 9.6" stroke="rgba(14,42,46,.55)" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </div>
+      <p>Reach your arms a little further, in line with your ears.</p>
+    </div>
+    <div class="dim"></div>
+  </section>
+
+  <!-- Assessment: "Here's what we can improve". Tapping "Next: your plan" pushes Today in. -->
+  <section class="screen" id="assess">
+    <img class="shot" src="screen_assessment.webp" alt="">
+    <i class="tap light" id="tapnext" style="left:196.5px;top:797px"></i>
+    <div class="dim"></div>
+  </section>
+
+  <!-- Today: the plan. Tapping the Progress tab cross-fades to Progress. -->
+  <section class="screen" id="today">
+    <img class="shot" src="screen_today.webp" alt="">
+    <i class="tap" id="tapprog" style="left:323px;top:806px"></i>
+  </section>
+
+  <!-- Progress. Tapping "Re-measure" brings the camera up over it. -->
+  <section class="screen" id="prog">
+    <img class="shot" src="screen_progress.webp" alt="">
+    <i class="tap" id="tapre" style="left:325px;top:697px"></i>
+    <div class="dim"></div>
+  </section>
+</div>
+
+<script>
+const DURATION = 11.0;            // seconds; frame DURATION equals frame 0, so the loop is seamless
+const MOVE = 0.5;                 // length of a screen change
+const AT = { assess: 1.0, today: 3.2, prog: 5.4, cam: 7.6 };   // when each screen starts arriving
+const SCAN = [8.2, 9.2];          // the scan sweeps the body
+const CUE_IN = 9.3;               // the cue card springs up
+const RINGS = 9.5;                // the flagged shoulder starts pulsing, and keeps pulsing across the loop point
+
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const lerp = (a, b, p) => a + (b - a) * p;
+const inOut = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const out = p => 1 - Math.pow(1 - p, 3);
+const back = p => 1 + 2.2 * Math.pow(p - 1, 3) + 1.2 * Math.pow(p - 1, 2);
+const bell = (t, a, b) => Math.sin(Math.PI * seg(t, a, b));
+const move = (t, at) => inOut(seg(t, at, at + MOVE));
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+function place(id, { show, x = 0, y = 0, z, opacity = 1, dim = 0, shadow = false }) {
+  const el = document.getElementById(id);
+  el.style.display = show ? 'block' : 'none';
+  el.style.zIndex = z;
+  el.style.opacity = opacity;
+  el.style.transform = `translate(${x}%,${y}%)`;
+  el.style.boxShadow = shadow ? '0 0 30px rgba(0,0,0,.22)' : 'none';
+  const d = el.querySelector('.dim');
+  if (d) d.style.opacity = dim;
+}
+function tap(el, t, at) {
+  const p = seg(t, at, at + .5);
+  el.style.opacity = p > 0 && p < 1 ? (1 - p) * .9 : 0;
+  el.style.transform = `scale(${lerp(.4, 1.4, out(p))})`;
+}
+
+function camera(t) {
+  // Scan sweeps the body while "Measuring" is up; each joint lights as it passes.
+  const sx = lerp(30, 370, inOut(seg(t, ...SCAN)));
+  $('#scan').style.left = sx + 'px';
+  $('#scan').style.opacity = bell(t, ...SCAN) * .9;
+  $$('.joint').forEach(j => {
+    const x = parseFloat(j.style.left);
+    const lit = t < SCAN[0] ? 0 : seg(sx, x - 10, x + 25) * (1 - seg(t, SCAN[1], SCAN[1] + .35));
+    j.style.opacity = lit;
+    j.style.boxShadow = `0 0 0 ${lerp(0, 7, lit)}px rgba(95,201,205,${.55 * lit})`;
+  });
+
+  // "Measuring" is up when the camera returns; it hands over to the cue, which then holds through the loop point.
+  const returned = t >= AT.cam - .1;
+  const m = seg(t, CUE_IN - .15, CUE_IN + .15);
+  const c = returned ? seg(t, CUE_IN, CUE_IN + .5) : 1;
+  $('#measuring').style.opacity = returned ? 1 - m : 0;
+  $('#measuring').style.transform = `translateY(${m * 14}px) scale(${1 - m * .03})`;
+  $('#cue').style.opacity = clamp(c * 2.5);
+  $('#cue').style.transform = `translateY(${(1 - back(c)) * 40}px)`;
+
+  // Time since the cue last started, wrapped so the pulse carries on through the loop point.
+  const since = (t - RINGS + DURATION) % DURATION;
+  const on = since < DURATION - RINGS + AT.assess + MOVE;
+  $$('.ring').forEach((ring, i) => {
+    const local = since - i * .45;
+    const p = local < 0 ? 0 : (local % .9) / .9;
+    ring.style.opacity = on && local >= 0 ? (1 - p) * .95 : 0;
+    ring.style.transform = `scale(${lerp(.8, 2.4, out(p))})`;
+  });
+  const talking = on && since > .1;
+  $('#cue .w1').style.opacity = talking ? .35 + .65 * (.5 + .5 * Math.sin(since * 9)) : 1;
+  $('#cue .w2').style.opacity = talking ? .35 + .65 * (.5 + .5 * Math.sin(since * 9 - 1.2)) : 1;
+}
+
+function render(t) {
+  t = ((t % DURATION) + DURATION) % DURATION;
+  const toAssess = move(t, AT.assess), toToday = move(t, AT.today), toProg = inOut(seg(t, AT.prog, AT.prog + .35)), toCam = move(t, AT.cam);
+
+  // Camera: under everything at the loop point, pushed aside by the assessment; later it rises over Progress.
+  if (t >= AT.cam) place('cam', { show: true, y: 100 * (1 - toCam), z: 9, shadow: toCam < 1 });
+  else place('cam', { show: t < AT.assess + MOVE, x: -30 * toAssess, z: 1, dim: .18 * toAssess });
+  // Assessment pushes in from the right, and is pushed aside by Today.
+  place('assess', { show: t >= AT.assess && t < AT.today + MOVE, x: t < AT.today ? 100 * (1 - toAssess) : -30 * toToday,
+    z: 2, dim: .18 * toToday, shadow: toAssess < 1 });
+  // Today pushes in; the Progress tab cross-fades over it.
+  place('today', { show: t >= AT.today && t < AT.prog + .35, x: 100 * (1 - toToday), z: 3, shadow: toToday < 1 });
+  place('prog', { show: t >= AT.prog && t < AT.cam + MOVE, z: 4, opacity: toProg, dim: .25 * toCam });
+
+  tap($('#tapnext'), t, AT.today - .4);
+  tap($('#tapprog'), t, AT.prog - .4);
+  tap($('#tapre'), t, AT.cam - .4);
+  camera(t);
+}
+
+window.DURATION = DURATION;
+window.render = render;
+window.sceneReady = Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+
+const q = new URLSearchParams(location.search);
+if (q.has('t')) render(+q.get('t'));
+else if (!q.has('capture')) {
+  const t0 = performance.now();
+  const loop = now => { render((now - t0) / 1000); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+} else render(0);
+</script>
+</body>
+</html>
