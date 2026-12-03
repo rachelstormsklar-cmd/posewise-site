@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Posewise — Better asanas. Six minutes a day.</title>
-<meta name="description" content="Posewise analyses your poses, then builds you a daily six-minute workout of the strength and flexibility exercises you need to improve your practice.">
+<title>Posewise: Yoga Form Coach for iPhone — Better asanas. Six minutes a day.</title>
+<meta name="description" content="Posewise is a free iPhone app that checks your yoga poses with the camera, speaks corrections while you hold them, and builds a six-minute daily workout to fix what it finds.">
+<link rel="canonical" href="https://posewise.app/">
 <meta property="og:title" content="Posewise — Better asanas. Six minutes a day.">
-<meta property="og:description" content="Camera-based pose analysis, live mid-pose corrections, and short workouts built for you.">
+<meta property="og:description" content="Camera-based yoga pose analysis, live mid-pose corrections, and short workouts built for you.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://posewise.app/">
 <meta property="og:image" content="https://posewise.app/assets/og.jpg">
@@ -14,6 +15,125 @@
 <meta name="apple-itunes-app" content="app-id=6829785525">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://posewise.app/#org",
+   "name": "Posewise",
+   "url": "https://posewise.app/",
+   "logo": "https://posewise.app/assets/apple-touch-icon.png",
+   "email": "hello@posewise.app"
+  },
+  {
+   "@type": "WebSite",
+   "name": "Posewise",
+   "url": "https://posewise.app/",
+   "publisher": {
+    "@id": "https://posewise.app/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Posewise",
+   "alternateName": "Posewise: Yoga Form Coach",
+   "operatingSystem": "iOS 16 or later",
+   "applicationCategory": "HealthApplication",
+   "description": "Posewise is a yoga form coach for iPhone. Prop your phone up, hold a pose, and it measures your alignment through the camera, tells you out loud what to adjust, and builds a short daily workout of the strength, flexibility and mobility exercises your poses need.",
+   "url": "https://posewise.app/",
+   "downloadUrl": "https://apps.apple.com/app/id6829785525",
+   "image": "https://posewise.app/assets/og.jpg",
+   "featureList": [
+    "Camera-based yoga pose alignment check for 19 poses",
+    "Live spoken corrections while you hold a pose",
+    "A score out of 100 for each pose",
+    "A three-week plan of six-minute daily workouts",
+    "Progress tracking by re-measuring poses",
+    "On-device video analysis; nothing is uploaded"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://posewise.app/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How does Posewise check my yoga form?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You prop your iPhone up a few steps away and hold a pose. Posewise measures your joint angles from the camera image (knee bend, hip and shoulder lines, arm reach) and compares each with a target range. It runs 106 alignment checks across 19 poses and gives each pose a score out of 100."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know if I’m doing a pose right when I practise at home?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Posewise speaks a correction while you’re in the pose, such as “Reach your arms a little further, in line with your ears,” so you can adjust without looking at the screen. Afterwards it shows which checks were in range and which weren’t. More ways to check your form at home."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know if I’m improving?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Re-measure any pose and Posewise compares it with your first check-in, in degrees and as a score out of 100. More ways to track yoga progress."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which poses does it cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nineteen: Downward Dog, Warrior I, II and III, Upward Dog, Chair, Crescent Lunge, Extended Side Angle, Goddess, Triangle, Tree, Cobra, Bridge, Mountain, Child’s Pose, Half Moon, Dancer, Eagle and Extended Hand-to-Big-Toe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my video uploaded?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The camera feed is analysed on your phone and never leaves it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Posewise is free on the App Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an Android version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. Posewise is iPhone-only today and needs iOS 16 or later."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace a yoga teacher?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It measures what a camera can see, which makes it a useful second pair of eyes for home practice. It gives general fitness guidance, not medical advice, so see a teacher, doctor or physical therapist about pain or injuries."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
 /* ============ Posewise site — mobile first ============ */
 :root{
@@ -136,7 +256,7 @@ input::placeholder{color:var(--ink-faint)}
 .thanks b{display:block;font-size:21px;font-weight:800;letter-spacing:-.026em;margin-bottom:4px}
 
 footer{padding:40px 0 56px;color:var(--ink-faint);font-size:14px;border-top:1px solid var(--line)}
-footer .links{display:flex;gap:20px;font-weight:600;margin-top:14px}
+footer .links{display:flex;flex-wrap:wrap;gap:10px 20px;font-weight:600;margin-top:14px}
 footer a{text-decoration:none}
 
 /* ============ tablet / desktop ============ */
@@ -230,6 +350,15 @@ footer a{text-decoration:none}
 .btn{white-space:nowrap}
 nav .navcta{padding:10px 16px;font-size:14px}
 @media(min-width:420px){nav .navcta{padding:11px 20px;font-size:15px}}
+.shead .sub{color:var(--ink-soft);font-size:17px;margin:0;max-width:640px}
+.faq{max-width:720px}
+.faq .about{font-size:18px;color:var(--ink-soft);margin:0 0 26px}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.faq details p{margin:10px 0 0;color:var(--ink-soft);font-size:16px}
+.faq details a,.faq .more a{color:var(--accent-deep)}
+.faq .more{margin:26px 0 0;font-size:16px;color:var(--ink-soft)}
 </style>
 </head>
 <body>
@@ -251,6 +380,7 @@ nav .navcta{padding:10px 16px;font-size:14px}
     <div class="links">
       <a href="#how">How it works</a>
       <a href="#poses">Poses</a>
+      <a href="#faq">Questions</a>
     </div>
     <a class="btn primary navcta" id="nav-appstore" href="https://apps.apple.com/app/id6829785525" rel="noopener">Get the app</a>
   </div>
@@ -364,7 +494,8 @@ nav .navcta{padding:10px 16px;font-size:14px}
   <div class="wrap">
     <div class="shead">
       <p class="kicker">The poses</p>
-      <h2>Fourteen poses to work on.</h2>
+      <h2>Fourteen pose guides.</h2>
+      <p class="sub">Posewise checks 19 poses. These 14 each have a free guide. The app also checks Warrior III, Half Moon, Dancer, Eagle and Extended Hand-to-Big-Toe.</p>
     </div>
     <div class="posegrid">
       <a class="pose" href="/poses/downward-dog"><div class="im a-downward_dog"></div><div class="cp">Downward Dog <span aria-hidden="true">→</span></div></a>
@@ -381,6 +512,51 @@ nav .navcta{padding:10px 16px;font-size:14px}
       <a class="pose" href="/poses/bridge"><div class="im a-bridge"></div><div class="cp">Bridge Pose <span aria-hidden="true">→</span></div></a>
       <a class="pose" href="/poses/mountain"><div class="im a-mountain"></div><div class="cp">Mountain <span aria-hidden="true">→</span></div></a>
       <a class="pose" href="/poses/childs-pose"><div class="im a-childs_pose"></div><div class="cp">Child’s Pose <span aria-hidden="true">→</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="shead">
+      <p class="kicker">Questions</p>
+      <h2>What Posewise is, in plain words.</h2>
+    </div>
+    <div class="faq">
+      <p class="about">Posewise is a yoga form coach for iPhone. Prop your phone up, hold a pose, and it measures your alignment through the camera, tells you out loud what to adjust, and builds a short daily workout of the strength, flexibility and mobility exercises your poses need.</p>
+      <details>
+        <summary>How does Posewise check my yoga form?</summary>
+        <p>You prop your iPhone up a few steps away and hold a pose. Posewise measures your joint angles from the camera image (knee bend, hip and shoulder lines, arm reach) and compares each with a target range. It runs 106 alignment checks across 19 poses and gives each pose a score out of 100.</p>
+      </details>
+      <details>
+        <summary>How do I know if I’m doing a pose right when I practise at home?</summary>
+        <p>Posewise speaks a correction while you’re in the pose, such as “Reach your arms a little further, in line with your ears,” so you can adjust without looking at the screen. Afterwards it shows which checks were in range and which weren’t. <a href="/guides/check-yoga-form-at-home">More ways to check your form at home</a>.</p>
+      </details>
+      <details>
+        <summary>How do I know if I’m improving?</summary>
+        <p>Re-measure any pose and Posewise compares it with your first check-in, in degrees and as a score out of 100. <a href="/guides/am-i-improving-at-yoga">More ways to track yoga progress</a>.</p>
+      </details>
+      <details>
+        <summary>Which poses does it cover?</summary>
+        <p>Nineteen: Downward Dog, Warrior I, II and III, Upward Dog, Chair, Crescent Lunge, Extended Side Angle, Goddess, Triangle, Tree, Cobra, Bridge, Mountain, Child’s Pose, Half Moon, Dancer, Eagle and Extended Hand-to-Big-Toe.</p>
+      </details>
+      <details>
+        <summary>Is my video uploaded?</summary>
+        <p>No. The camera feed is analysed on your phone and never leaves it.</p>
+      </details>
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>Posewise is free on the App Store.</p>
+      </details>
+      <details>
+        <summary>Is there an Android version?</summary>
+        <p>Not yet. Posewise is iPhone-only today and needs iOS 16 or later.</p>
+      </details>
+      <details>
+        <summary>Does it replace a yoga teacher?</summary>
+        <p>No. It measures what a camera can see, which makes it a useful second pair of eyes for home practice. It gives general fitness guidance, not medical advice, so see a teacher, doctor or physical therapist about pain or injuries.</p>
+      </details>
+      <p class="more">Guides: <a href="/guides/check-yoga-form-at-home">How to check your yoga form at home</a> · <a href="/guides/am-i-improving-at-yoga">How to tell if you’re improving at yoga</a> · <a href="/guides/yoga-form-check-apps">Apps that check your yoga form</a> · <a href="/fixes/">Common pose problems</a> · <a href="/exercises/">Exercises</a></p>
     </div>
   </div>
 </section>
@@ -415,7 +591,7 @@ nav .navcta{padding:10px 16px;font-size:14px}
       <a href="#top" class="logowrap" style="width:112px;height:28px" aria-label="Posewise"><svg role="img" aria-label="Posewise"><use href="#pw-logo"/></svg></a>
       <p style="margin:12px 0 0">© 2026 Posewise.</p>
     </div>
-    <div class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div>
+    <div class="links"><a href="/guides/">Guides</a><a href="/exercises/">Exercises</a><a href="/fixes/">Fixes</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div>
   </div>
 </footer>
 

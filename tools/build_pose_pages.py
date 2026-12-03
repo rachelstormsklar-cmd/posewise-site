@@ -4,7 +4,8 @@
 - poses/<slug>.html for every tools/poses/<slug>.json
 - exercises/<slug>.html for every exercise the pose guides use (copy in tools/exercises.json)
 - fixes/<slug>.html for every tools/fixes/<slug>.json
-- exercises/index.html and fixes/index.html
+- guides/<slug>.html for every tools/guides/<slug>.json (question pages: sections of rows, cards, lists, links)
+- exercises/index.html, fixes/index.html and guides/index.html
 
 Run from anywhere: python3 tools/build_pose_pages.py
 Page style, layout and nav/footer live in tools/partials.html. Copy lives in the JSON files.
@@ -17,7 +18,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 SITE = "https://posewise.app"
-UPDATED = "2026-11-13"
+UPDATED = "2026-12-03"
 UPDATED_TEXT = "November 3, 2026"
 
 # Home page grid order, so "More guides" and llms.txt read in the same order as the site.
@@ -157,7 +158,8 @@ def page(p, others):
 APP_LD = {"@type": "SoftwareApplication", "name": "Posewise", "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
           "description": "An iPhone app that uses the camera to check yoga pose alignment, gives live spoken corrections, and builds a six-minute daily workout of the exercises you need.",
-          "url": f"{SITE}/"}
+          "url": f"{SITE}/", "downloadUrl": "https://apps.apple.com/app/id6829785525",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 
 
 def head(title, description, url, og_title, og_description, ld, hero):
@@ -190,8 +192,8 @@ def head(title, description, url, og_title, og_description, ld, hero):
 '''
 
 
-def tail(more):
-    return f'''  <p class="meta">Updated {UPDATED_TEXT} · General information, not medical advice.<br>{more}</p>
+def tail(more, updated=UPDATED_TEXT):
+    return f'''  <p class="meta">Updated {updated} · General information, not medical advice.<br>{more}</p>
 </main>
 
 {partial("FOOTER")}
@@ -346,6 +348,64 @@ def fix_page(q, poses, others):
 {faq_html(q["faq"])}''' + tail(f"More fixes: {more}")
 
 
+def guide_section(s):
+    out = f'  <h2>{esc(s["h2"])}</h2>\n'
+    if s.get("sub"):
+        out += f'  <p class="sub">{esc(s["sub"])}</p>\n'
+    if s.get("rows"):
+        out += '  <ul class="rubric">\n' + "".join(
+            f'      <li><span class="name">{esc(r["name"])}</span><span class="good">{esc(r["good"])}</span>'
+            + (f'<span class="target">{esc(r["target"])}<small>{esc(r["small"])}</small></span>' if r.get("target") else "")
+            + "</li>\n" for r in s["rows"]) + "  </ul>\n"
+    for c in s.get("cards", []):
+        out += (f'  <section class="fix">\n    <p class="say"><b>{esc(c["title"])}</b></p>\n'
+                f'    <p class="why">{esc(c["body"])}</p>\n'
+                f'    <p class="check"><b>{esc(c["label"])}</b> {esc(c["note"])}</p>\n  </section>\n')
+    if s.get("list"):
+        out += '  <ul class="meanwhile">\n' + "".join(f"    <li>{esc(m)}</li>\n" for m in s["list"]) + "  </ul>\n"
+    if s.get("links"):
+        out += '  <ul class="qlinks">\n' + "".join(
+            f'    <li><a href="{k["href"]}">{esc(k["text"])}</a></li>\n' for k in s["links"]) + "  </ul>\n"
+    return out + "\n"
+
+
+def long_date(iso):
+    y, m, d = (int(n) for n in iso.split("-"))
+    return f'{["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m - 1]} {d}, {y}'
+
+
+def guide_page(g, others):
+    url = f'{SITE}/guides/{g["slug"]}'
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": g["question"], "description": g["meta_description"],
+         "image": f"{SITE}/assets/og.jpg", "datePublished": g["published"], "dateModified": g.get("updated", g["published"]),
+         "author": {"@type": "Organization", "name": "Posewise", "url": f"{SITE}/"},
+         "publisher": {"@type": "Organization", "name": "Posewise", "url": f"{SITE}/"},
+         "mainEntityOfPage": url},
+        crumbs(("Posewise", f"{SITE}/"), ("Guides", f"{SITE}/guides/"), (g["question"], url)),
+        APP_LD,
+        faq_ld(g["faq"]),
+    ]}
+    more = " · ".join(f'<a href="/guides/{o["slug"]}">{esc(o["question"])}</a>' for o in others)
+    return head(f'{g["title"]} — Posewise', g["meta_description"], url, g["question"],
+                g["meta_description"], ld, "") + f'''  <header>
+    <p class="kicker"><a href="/guides/">Guide</a></p>
+    <h1>{esc(g["question"])}</h1>
+    <p class="lede">{esc(g["answer"])}</p>
+  </header>
+
+{"".join(guide_section(s) for s in g["sections"])}{cta(g["cta"]["heading"], g["cta"]["body"])}  <h2>Quick answers</h2>
+{faq_html(g["faq"])}''' + tail(f"More guides: {more}", long_date(g.get("updated", g["published"])))
+
+
+def check_guide(g):
+    """Every internal link in a guide must point at a page that exists."""
+    for href in re.findall(r'href=\\?"(/[^"#\\]*)', json.dumps(g, ensure_ascii=False)):
+        path = href.strip("/")
+        assert not path or (ROOT / f"{path}.html").exists() or (ROOT / path / "index.html").exists() \
+            or (TOOLS / f"{path}.json").exists() or path == "guides", f'{g["slug"]}: broken link {href}'
+
+
 def index_page(path, title, h1, lede, description, items, ld_name):
     url = f"{SITE}/{path}/"
     ld = {"@context": "https://schema.org", "@graph": [
@@ -358,7 +418,7 @@ def index_page(path, title, h1, lede, description, items, ld_name):
   </header>
 
 {items}
-{cta("Find out which ones you need", "Posewise checks your poses with your iPhone camera and builds a six-minute daily plan from the exercises that target what it finds. Video never leaves your phone.")}''' + tail('<a href="/#poses">Pose guides</a> · <a href="/exercises/">Exercises</a> · <a href="/fixes/">Common fixes</a>')
+{cta("Find out which ones you need", "Posewise checks your poses with your iPhone camera and builds a six-minute daily plan from the exercises that target what it finds. Video never leaves your phone.")}''' + tail('<a href="/guides/">Guides</a> · <a href="/#poses">Pose guides</a> · <a href="/exercises/">Exercises</a> · <a href="/fixes/">Common fixes</a>')
 
 
 def check_fix(q, poses):
@@ -434,7 +494,21 @@ def main():
         "Common yoga pose problems, what usually causes each one, a quick check to tell which, and the exercises that fix it.",
         fix_list, "Common fixes"))
 
-    urls = ([f"{SITE}/", f"{SITE}/support"] + [f'{SITE}/poses/{p["slug"]}' for p in ordered]
+    guides = sorted((json.loads(path.read_text()) for path in (TOOLS / "guides").glob("*.json")), key=lambda g: g["order"])
+    (ROOT / "guides").mkdir(exist_ok=True)
+    for g in guides:
+        check_guide(g)
+        (ROOT / "guides" / f'{g["slug"]}.html').write_text(guide_page(g, [o for o in guides if o is not g]))
+    guide_list = '  <ul class="qlinks big">\n' + "".join(
+        f'    <li><a href="/guides/{g["slug"]}">{esc(g["question"])}</a></li>\n' for g in guides) + "  </ul>\n"
+    (ROOT / "guides" / "index.html").write_text(index_page(
+        "guides", "Yoga Form and Progress Guides — Posewise", "Form and progress guides",
+        "How to tell whether you’re doing a pose right, and whether you’re getting better at it, when you practise on your own.",
+        "Plain answers to common home-practice questions: how to check your yoga form without a teacher, and how to tell if you’re improving.",
+        guide_list, "Guides"))
+
+    urls = ([f"{SITE}/", f"{SITE}/support"] + [f"{SITE}/guides/"] + [f'{SITE}/guides/{g["slug"]}' for g in guides]
+            + [f'{SITE}/poses/{p["slug"]}' for p in ordered]
             + [f"{SITE}/fixes/"] + [f'{SITE}/fixes/{q["slug"]}' for q in fixes]
             + [f"{SITE}/exercises/"] + [f'{SITE}/exercises/{x["slug"]}' for x in exercises])
     (ROOT / "sitemap.xml").write_text(
@@ -444,6 +518,8 @@ def main():
 
     llms = (ROOT / "llms.txt").read_text()
     sections = {
+        "Guides": "".join(
+            f'- [{g["question"]}]({SITE}/guides/{g["slug"]}): {g["llms_summary"]}\n' for g in guides),
         "Pose guides": "".join(
             f'- [How to improve your {p["name"]}]({SITE}/poses/{p["slug"]}): {p["llms_summary"]}\n' for p in ordered),
         "Common fixes": "".join(
@@ -456,7 +532,7 @@ def main():
             llms = llms.replace("\n## About", f"\n## {name}\n\n\n## About")
         llms = re.sub(rf"(## {name}\n\n)(.*?)(\n## )", lambda m: m.group(1) + body + m.group(3), llms, flags=re.S)
     (ROOT / "llms.txt").write_text(llms)
-    print(f"built {len(ordered)} pose pages, {len(fixes)} fix pages, {len(exercises)} exercise pages")
+    print(f"built {len(guides)} guide pages, {len(ordered)} pose pages, {len(fixes)} fix pages, {len(exercises)} exercise pages")
 
 
 if __name__ == "__main__":

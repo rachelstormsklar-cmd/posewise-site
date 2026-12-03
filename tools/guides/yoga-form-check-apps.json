@@ -1,0 +1,104 @@
+{
+  "slug": "yoga-form-check-apps",
+  "order": 3,
+  "question": "Which apps check your yoga form with your phone camera?",
+  "title": "Apps That Check Your Yoga Form With a Phone Camera (2026)",
+  "meta_description": "Six iPhone apps that use the camera to check yoga poses, and how they differ: spoken cues, haptic cues, on-screen overlays, scores and progress tracking.",
+  "answer": "A handful of iPhone apps now use the camera to check yoga poses. They differ mostly in how they tell you what’s off (voice, vibration or an on-screen overlay) and in what they do with the result afterwards.",
+  "sections": [
+    {
+      "h2": "Read this first",
+      "sub": "We make Posewise, so this is our view. Details of the other apps come from their own App Store listings, checked on December 3, 2026. We haven’t tested them side by side."
+    },
+    {
+      "h2": "The apps",
+      "cards": [
+        {
+          "title": "<a href=\"https://apps.apple.com/app/id6829785525\" rel=\"noopener\">Posewise</a>",
+          "body": "Measures joint angles in 19 poses and scores each one out of 100. Speaks corrections while you hold the pose. Then builds a three-week plan of six-minute daily workouts: the strength, flexibility and mobility exercises for what it found. Re-measure any pose to see the change.",
+          "label": "Good fit if",
+          "note": "you want to know what’s holding a pose back and what to train. It isn’t a library of classes or flows."
+        },
+        {
+          "title": "<a href=\"https://apps.apple.com/app/id1474448636\" rel=\"noopener\">Prayoga</a>",
+          "body": "A yoga course for beginners with an alignment check built in. Its listing says it uses computer vision to analyse your posture in real time and gives feedback through on-screen instructions.",
+          "label": "Good fit if",
+          "note": "you want guided lessons with a form check alongside."
+        },
+        {
+          "title": "<a href=\"https://apps.apple.com/app/id6790610128\" rel=\"noopener\">FlexCue</a>",
+          "body": "Tracks your form with the iPhone camera plus motion data from an Apple Watch or AirPods, and tells you what’s off through vibration patterns instead of a screen or a voice.",
+          "label": "Good fit if",
+          "note": "you wear an Apple Watch or AirPods and want silent cues."
+        },
+        {
+          "title": "<a href=\"https://apps.apple.com/app/id6760512056\" rel=\"noopener\">Eight Angle</a>",
+          "body": "Detects your poses as you move through your own practice, then shows what you held, for how long, and how your form is changing over time.",
+          "label": "Good fit if",
+          "note": "you want a record of a free-flowing practice more than corrections in the moment."
+        },
+        {
+          "title": "<a href=\"https://apps.apple.com/app/id6758340975\" rel=\"noopener\">True Pose</a>",
+          "body": "Shows a live skeleton overlay on the camera view. You match a target pose, get a score, and it takes a photo automatically when you hit it. Covers yoga, Pilates and gym exercises.",
+          "label": "Good fit if",
+          "note": "you want one tool across several kinds of training."
+        },
+        {
+          "title": "<a href=\"https://apps.apple.com/app/id1569843184\" rel=\"noopener\">Yoga AI</a>",
+          "body": "Draws a wireframe over your body and, after the exercise, gives an accuracy figure, a comparison with an ideal wireframe and written feedback. You can set accuracy goals and see them on a graph.",
+          "label": "Good fit if",
+          "note": "you like a single accuracy number to chase."
+        }
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "rows": [
+        {"name": "Corrections while you hold the pose", "good": "Posewise speaks them, FlexCue uses vibration, Prayoga and True Pose show them on screen."},
+        {"name": "A record of your progress", "good": "Posewise, Eight Angle and Yoga AI keep your results so you can compare over time."},
+        {"name": "Knowing what to train next", "good": "Posewise turns what it measured into a daily exercise plan."},
+        {"name": "Lessons or a wider workout library", "good": "Prayoga teaches yoga to beginners. True Pose covers Pilates and gym work."}
+      ]
+    },
+    {
+      "h2": "What no camera app can do",
+      "list": [
+        "Feel pain. If something hurts, stop, whatever the app says.",
+        "See a joint that’s hidden behind your body. Camera position matters.",
+        "Work well in poor light or with very loose clothing.",
+        "Replace a teacher or physical therapist for injuries."
+      ]
+    },
+    {
+      "h2": "Checking your form without an app",
+      "links": [
+        {"href": "/guides/check-yoga-form-at-home", "text": "How to check your yoga form at home"},
+        {"href": "/guides/am-i-improving-at-yoga", "text": "How to tell if you’re improving at yoga"}
+      ]
+    }
+  ],
+  "cta": {
+    "heading": "Try Posewise",
+    "body": "Prop up your iPhone, hold a pose, and Posewise measures your alignment, tells you out loud what to adjust, and builds a six-minute daily plan from what it finds. Video never leaves your phone."
+  },
+  "faq": [
+    {
+      "q": "Are yoga form check apps accurate?",
+      "a": "They estimate joint positions from the camera image, which is good enough to spot a knee that isn’t bending far enough or arms that aren’t level. Accuracy drops with poor light, loose clothing or when part of your body is out of frame. Treat the numbers as a guide."
+    },
+    {
+      "q": "Is there a free app that checks yoga poses?",
+      "a": "Posewise is free on the App Store for iPhone. The other apps listed here are free to download; check each listing for in-app purchases."
+    },
+    {
+      "q": "Is my video uploaded when I use one of these apps?",
+      "a": "It depends on the app, so check its privacy details. In Posewise the camera feed is analysed on your phone and never leaves it."
+    },
+    {
+      "q": "Is Posewise available on Android?",
+      "a": "Not yet. Posewise is iPhone-only today and needs iOS 16 or later."
+    }
+  ],
+  "llms_summary": "six iPhone apps that check yoga poses with the camera (Posewise, Prayoga, FlexCue, Eight Angle, True Pose, Yoga AI), how each gives feedback, who each suits, and what camera apps can’t do. Written by Posewise; other apps described from their App Store listings.",
+  "published": "2026-12-03"
+}

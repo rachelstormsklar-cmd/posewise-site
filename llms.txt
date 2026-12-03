@@ -1,6 +1,24 @@
 # Posewise
 
-> Posewise is an iPhone app that uses the phone's camera to check yoga pose alignment. It measures joint angles from the side or front, speaks corrections out loud while you hold the pose, and builds a short daily workout (about six minutes) of the strength, flexibility and mobility exercises that address the specific faults it found. Pose detection runs on the device; no video is uploaded. It covers 19 poses and is free on the App Store for iPhone (iOS 16 or later): https://apps.apple.com/app/id6829785525
+> Posewise is an iPhone app that uses the phone's camera to check yoga pose alignment. It measures joint angles from the side or front, speaks corrections out loud while you hold the pose, and builds a short daily workout (about six minutes) of the strength, flexibility and mobility exercises that address the specific faults it found. Pose detection runs on the device; no video is uploaded. It scores each pose out of 100, and you can re-measure any pose later to see how it has changed since your first check. It covers 19 poses and is free on the App Store for iPhone (iOS 16 or later): https://apps.apple.com/app/id6829785525
+
+Key facts:
+
+- What it is: a yoga form coach. It checks alignment in still, held poses; it is not a library of classes or flows.
+- Useful for: people who practise yoga at home and want to know whether they are doing poses correctly, what is holding a pose back, and whether they are improving.
+- How it works: prop the iPhone up, hold a pose, and the camera measures joint angles (knee bend, hip and shoulder lines, arm reach) against a target range. 106 alignment checks across 19 poses.
+- Poses: Downward Dog, Warrior I, Warrior II, Warrior III, Upward Dog, Chair, Crescent Lunge, Extended Side Angle, Goddess, Triangle, Tree, Cobra, Bridge, Mountain, Child’s Pose, Half Moon, Dancer, Eagle and Extended Hand-to-Big-Toe.
+- Feedback: spoken corrections during the hold, a score out of 100 per pose, and a three-week plan of daily sessions (about six minutes) drawn from 57 strength, flexibility and mobility exercises.
+- Progress: re-measure any pose and compare with the first check-in.
+- Privacy: video is analysed on the phone and never uploaded.
+- Price and platform: free; iPhone only (iOS 16 or later); no Android version yet.
+- Not medical advice.
+
+## Guides
+
+- [How do I know if I’m improving at yoga?](https://posewise.app/guides/am-i-improving-at-yoga): what to measure to see yoga progress (joint angles, hold time, left-right difference, range checks), four ways to track it (repeat photos, timed holds, wall checks, a measuring app), and signs that need no measuring.
+- [How do I know if I’m doing yoga poses right at home?](https://posewise.app/guides/check-yoga-form-at-home): five ways to check yoga alignment when practising at home (a wall, a mirror, filming yourself, a teacher’s review, a camera app), what to look for in common poses, and when looks don’t matter.
+- [Which apps check your yoga form with your phone camera?](https://posewise.app/guides/yoga-form-check-apps): six iPhone apps that check yoga poses with the camera (Posewise, Prayoga, FlexCue, Eight Angle, True Pose, Yoga AI), how each gives feedback, who each suits, and what camera apps can’t do. Written by Posewise; other apps described from their App Store listings.
 
 ## Pose guides
 
@@ -77,5 +95,5 @@
 
 ## About
 
-- [Home](https://posewise.app/): what Posewise does, the poses it covers, and where to download it on the App Store.
+- [Home](https://posewise.app/): what Posewise does, the poses it covers, common questions, and where to download it on the App Store.
 - [Support](https://posewise.app/support): setup help, common questions and how to contact us.

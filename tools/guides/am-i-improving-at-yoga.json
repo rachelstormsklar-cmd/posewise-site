@@ -1,0 +1,92 @@
+{
+  "slug": "am-i-improving-at-yoga",
+  "order": 1,
+  "question": "How do I know if I’m improving at yoga?",
+  "title": "How to Tell If You’re Improving at Yoga: What to Measure",
+  "meta_description": "Yoga progress is hard to feel week to week. Pick two or three poses and measure the same thing a few weeks apart: joint angles, hold time, or the same photo.",
+  "answer": "Pick two or three poses and measure the same thing in each, a few weeks apart: a joint angle, how long you can hold the shape, or how the same photo looks. Feeling better counts too, but it’s hard to compare from one week to the next.",
+  "sections": [
+    {
+      "h2": "What you can actually measure",
+      "sub": "Progress in a pose is mostly strength, range and control. Each one shows up as something you can see or count.",
+      "rows": [
+        {"name": "Joint angles", "good": "How far your front knee bends in Warrior II, how flat your back is in Downward Dog.", "target": "Degrees", "small": "from a photo or app"},
+        {"name": "Hold time", "good": "How long you hold the pose before the shape starts to drift.", "target": "Seconds", "small": "with a timer"},
+        {"name": "Left and right", "good": "The gap between your two sides getting smaller.", "target": "Difference", "small": "side to side"},
+        {"name": "Range checks", "good": "Simple tests away from the pose, like knee-to-wall for your ankles.", "target": "Distance", "small": "against a wall"}
+      ]
+    },
+    {
+      "h2": "Four ways to track it",
+      "cards": [
+        {
+          "title": "Take the same photo every few weeks",
+          "body": "Same pose, same spot, phone propped at hip height a few steps away, side-on to you. Put the old and new photos next to each other.",
+          "label": "Look for.",
+          "note": "One thing per pose: the bend of your front knee, the line of your back, how high your arms reach."
+        },
+        {
+          "title": "Time your holds",
+          "body": "Hold the pose with a timer and stop when the shape changes: the knee straightens, the arms drop, the hips sag. That number goes up as you get stronger.",
+          "label": "Good for.",
+          "note": "Warrior II, Chair, Plank, Tree and other poses where strength or balance gives out first."
+        },
+        {
+          "title": "Repeat a simple range check",
+          "body": "Some limits are easier to test outside the pose. A <a href=\"/fixes/back-heel-lifts-warrior-1\">knee-to-wall check</a> shows ankle range, and a <a href=\"/fixes/arms-overhead\">wall check</a> shows whether your arms reach overhead without your back arching.",
+          "label": "Good for.",
+          "note": "Flexibility and mobility, which change slowly and are easy to misjudge by feel."
+        },
+        {
+          "title": "Use an app that measures the pose",
+          "body": "Posewise measures your joint angles through your iPhone camera and gives each pose a score out of 100. Re-measure any pose later and it shows the change since your first check-in.",
+          "label": "Good for.",
+          "note": "Numbers you don’t have to work out yourself. It covers 19 poses and is free. See <a href=\"/guides/yoga-form-check-apps\">other apps that do this</a>."
+        }
+      ]
+    },
+    {
+      "h2": "Signs that don’t need measuring",
+      "list": [
+        "A pose that needed a block or a bent knee no longer does.",
+        "Your breathing stays slow in a hold that used to make you hold your breath.",
+        "You wobble less in Tree and other balances.",
+        "You notice a fault yourself, like a knee drifting in, and correct it.",
+        "Getting into the pose takes less setup and less thought."
+      ]
+    },
+    {
+      "h2": "Stuck on a pose?",
+      "sub": "If a pose looks the same after months, it’s usually one specific limit that practising the pose alone doesn’t train.",
+      "links": [
+        {"href": "/fixes/", "text": "Common pose problems, and what causes each"},
+        {"href": "/#poses", "text": "Pose guides: what holds back each pose"},
+        {"href": "/guides/check-yoga-form-at-home", "text": "How to check your form at home"}
+      ]
+    }
+  ],
+  "cta": {
+    "heading": "See your poses as numbers",
+    "body": "Posewise measures your poses through your iPhone camera, scores each one out of 100, and builds a six-minute daily plan from what it finds. Re-measure whenever you like to see the change. Video never leaves your phone."
+  },
+  "faq": [
+    {
+      "q": "How long does it take to see progress in yoga?",
+      "a": "Strength and control usually change first, within a few weeks of regular practice. Flexibility is slower: expect weeks to months, and expect it to vary a lot from person to person."
+    },
+    {
+      "q": "Is flexibility the best sign of progress?",
+      "a": "No. Many poses are limited by strength or control, not range. Holding Warrior II with a steady 90° front knee is progress even if you’re no more flexible than before."
+    },
+    {
+      "q": "I’ve practised for months and my poses look the same. Why?",
+      "a": "Usually one specific limit, such as tight calves or weak outer hips, is holding the pose back, and the pose itself doesn’t train it enough. Find the limit and work on it directly with a targeted exercise."
+    },
+    {
+      "q": "Can an app tell me if I’m improving at yoga?",
+      "a": "For what a camera can see, yes: joint angles, alignment and how they change over time. It can’t measure your breathing, your effort or how the pose feels, so use it alongside your own sense of the practice."
+    }
+  ],
+  "llms_summary": "what to measure to see yoga progress (joint angles, hold time, left-right difference, range checks), four ways to track it (repeat photos, timed holds, wall checks, a measuring app), and signs that need no measuring.",
+  "published": "2026-12-03"
+}
